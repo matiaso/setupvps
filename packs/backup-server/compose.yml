@@ -1,0 +1,13 @@
+services:
+  rest-server:
+    image: restic/rest-server:0.15.0
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      PASSWORD_FILE: /users/htpasswd
+      # Append-only: clients can add backups but not delete them (ransomware on a client can't
+      # wipe its backups). Private repos: each user only reaches /<username>/...
+      OPTIONS: --append-only --private-repos --proxy-headers
+    volumes:
+      - ./repos:/data
+      - ./users:/users

@@ -1,0 +1,6 @@
+git.{$DOMAIN} {
+	request_body {
+		max_size 512MB
+	}
+	reverse_proxy gitea:3000
+}

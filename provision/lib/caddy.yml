@@ -1,0 +1,16 @@
+# Caddy in front of every compose pack: the only container publishing 80/443.
+services:
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN}
+      PUBLIC_IP: ${PUBLIC_IP}
+      HOME_URL: ${HOME_URL}
+      BACKUP_PORT: ${BACKUP_PORT:-443}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./caddy/data:/data
+      - ./caddy/config:/config
+      - /var/lib/setupvps/sock:/run/setupvps   # backup agent socket (Caddyfile.backup)

@@ -1,0 +1,134 @@
+{
+  "id": "media-pack",
+  "name": "Media Pack",
+  "software": "Jellyfin",
+  "tagline": "Your own streaming service, with requests, automation and maintenance included.",
+  "seo_title": "Jellyfin, Sonarr & Radarr on a VPS: one-click media server",
+  "seo_description": "Your own streaming service: Jellyfin, Seerr requests, the *arr apps, single sign-on and automatic updates, all set up for you.",
+  "groups": {
+    "Media": [
+      "Jellyfin",
+      "Seerr"
+    ],
+    "Automation": [
+      "Sonarr",
+      "Radarr",
+      "Prowlarr",
+      "FlareSolverr",
+      "Bazarr",
+      "qBittorrent"
+    ],
+    "Access & security": [
+      "Automatic HTTPS",
+      "Single sign-on (Authelia)",
+      "Firewall and Fail2ban"
+    ],
+    "Maintenance": [
+      "Automatic updates",
+      "Uptime Kuma",
+      "File Browser",
+      "Homepage dashboard"
+    ]
+  },
+  "os_image": "ubuntu-26.04",
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 4,
+  "suggested_server": [
+    "2 × Intel® Xeon® Gold 6150",
+    "4 GB RAM",
+    "60 GB NVMe",
+    "Unlimited traffic"
+  ],
+  "estimate": "30 to 45 minutes on a brand-new server",
+  "steps": [
+    {
+      "key": "system",
+      "label": "Installing Docker, firewall and Fail2ban",
+      "marker": "Swap"
+    },
+    {
+      "key": "apps",
+      "label": "Downloading and starting the apps",
+      "marker": "Starting containers"
+    },
+    {
+      "key": "configure",
+      "label": "Configuring and connecting the apps",
+      "marker": "Preconfiguring services"
+    }
+  ],
+  "details": {
+    "Swap": "Adding swap space",
+    "Packages": "Installing system packages",
+    "Waiting for the server's first-boot updates": "Waiting for the server's first-boot updates (often 10+ minutes on a brand-new server)",
+    "Firewall and Fail2ban": "Setting up the firewall and Fail2ban",
+    "Directories": "Creating folders",
+    "Configuration": "Generating passwords and configuration",
+    "Starting containers": "Downloading and starting the apps (about 3 GB of images)",
+    "Preconfiguring services": "Waiting for the apps to start",
+    "Done": "Finishing up"
+  },
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Next: add the indexers you're entitled to use in Prowlarr. They're pushed to Sonarr and Radarr automatically."
+  },
+  "links": [
+    {
+      "name": "Dashboard",
+      "sub": "home"
+    },
+    {
+      "name": "Jellyfin",
+      "sub": "jellyfin"
+    },
+    {
+      "name": "Requests",
+      "sub": "requests"
+    },
+    {
+      "name": "Sonarr",
+      "sub": "sonarr"
+    },
+    {
+      "name": "Radarr",
+      "sub": "radarr"
+    },
+    {
+      "name": "Prowlarr",
+      "sub": "prowlarr"
+    },
+    {
+      "name": "Bazarr",
+      "sub": "bazarr"
+    },
+    {
+      "name": "qBittorrent",
+      "sub": "qbit"
+    },
+    {
+      "name": "Uptime Kuma",
+      "sub": "status"
+    },
+    {
+      "name": "Files",
+      "sub": "files"
+    }
+  ],
+  "category": "media",
+  "status": "available",
+  "about": "Your own Netflix-style streaming service. Jellyfin streams your movies and shows to TVs, phones and browsers, Seerr lets people request titles, and Sonarr, Radarr, Prowlarr, Bazarr and qBittorrent automate the rest. Everything comes preconfigured and connected, with single sign-on for the admin tools, monitoring and automatic updates.",
+  "use_cases": [
+    "Streaming your own media library anywhere",
+    "Sharing a library with family",
+    "Automating subtitles and downloads"
+  ],
+  "getting_started": [
+    "Open the Dashboard (https://home.{domain}) and sign in as admin with the password from the setup screen.",
+    "In Prowlarr, add the indexers you're entitled to use. They're pushed to Sonarr and Radarr automatically.",
+    "Open Requests (https://requests.{domain}), sign in with the same admin account and request a movie or show. It downloads, gets renamed and appears in Jellyfin by itself.",
+    "Install the Jellyfin app on your TV or phone, enter the server address https://jellyfin.{domain} and sign in.",
+    "Have files already? Upload them in Files (https://files.{domain}) into media/downloads and they show up in Jellyfin's Downloads library within seconds.",
+    "Invite family: in Jellyfin, open Administration → Dashboard → Users and create an account for each person. They can then use Requests with their Jellyfin login."
+  ]
+}

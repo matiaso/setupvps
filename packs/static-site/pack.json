@@ -1,0 +1,48 @@
+{
+  "id": "static-site",
+  "name": "Static Website",
+  "software": "Static website",
+  "category": "web",
+  "tagline": "Upload HTML files in the browser and they're live with HTTPS.",
+  "seo_title": "Host a static website on a VPS: upload HTML, get HTTPS",
+  "seo_description": "Drag your HTML files into the browser and they're live with HTTPS on your own server. No FTP, no shared hosting.",
+  "groups": {
+    "Website": [
+      "Caddy web server",
+      "File Browser"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "about": "The simplest way to put HTML online: a fast web server with automatic HTTPS, plus a File Browser page where you drag and drop your files. Ideal for sites exported from a static site generator or a single landing page.",
+  "use_cases": [
+    "A landing page or coming-soon page",
+    "A site built with Hugo, Astro or Jekyll",
+    "Hosting documentation or downloads"
+  ],
+  "estimate": "5 to 20 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Sign in to the file manager at https://files.<your domain> and upload your site. Files appear on your website right away."
+  },
+  "links": [
+    {
+      "name": "Website",
+      "sub": "www"
+    },
+    {
+      "name": "File manager",
+      "sub": "files"
+    }
+  ],
+  "getting_started": [
+    "Open https://www.{domain} to see the placeholder page your server is already serving over HTTPS.",
+    "Sign in to the file manager at https://files.{domain} with the username admin and the password from the setup screen.",
+    "Upload your site: drag your index.html, CSS, images and folders into the file manager.",
+    "Reload https://www.{domain}: changes are live immediately. Pages also work without .html, so about.html opens at /about.",
+    "Add a 404.html to show your own page for missing URLs.",
+    "Change your password in the file manager under Settings → Profile settings."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mail-server",
+  "name": "Mail Server",
+  "category": "communication",
+  "tagline": "Your own email with webmail, spam filtering and DKIM.",
+  "groups": {
+    "Mail": [
+      "Stalwart"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "note": "Needs your own domain and outbound port 25.",
+  "status": "coming_soon",
+  "about": "Run your own email with Stalwart: IMAP, SMTP, webmail, spam filtering and DKIM signing in one modern server. It needs your own domain and a VPS where outbound port 25 is open.",
+  "use_cases": [
+    "Email on your own domain",
+    "Leaving Gmail or Outlook",
+    "Transactional email for your apps"
+  ]
+}

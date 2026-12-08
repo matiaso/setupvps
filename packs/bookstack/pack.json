@@ -1,0 +1,43 @@
+{
+  "id": "bookstack",
+  "name": "Wiki",
+  "software": "BookStack",
+  "category": "productivity",
+  "tagline": "A simple, well-organised knowledge base: shelves, books and pages.",
+  "seo_title": "Install BookStack on a VPS in one click: self-hosted wiki",
+  "seo_description": "BookStack installed on your own server with MariaDB, HTTPS and your admin login. Organise docs in shelves, books and pages.",
+  "groups": {
+    "Wiki": [
+      "BookStack",
+      "MariaDB"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin@{domain}",
+    "password_key": "admin_password",
+    "note": "Log in with the email address above. Create a shelf, then books and pages inside it."
+  },
+  "links": [
+    {
+      "name": "Wiki",
+      "sub": "wiki"
+    }
+  ],
+  "about": "BookStack is a simple, well-organised wiki: shelves, books, chapters and pages, with a WYSIWYG or Markdown editor, search and permissions. This pack sets it up with MariaDB and replaces the default admin login with your own.",
+  "use_cases": [
+    "A company knowledge base",
+    "Documentation and how-to guides",
+    "Onboarding material for new hires"
+  ],
+  "getting_started": [
+    "Sign in at https://wiki.{domain} with the email admin@{domain} and the password from the setup screen.",
+    "Update your name and email in the top-right menu → My Account.",
+    "Create a Shelf, then Books inside it, and Chapters and Pages inside those.",
+    "Invite your team in Settings → Users and give them a role (Viewer, Editor or Admin).",
+    "Search at the top finds text across every shelf, book and page."
+  ]
+}

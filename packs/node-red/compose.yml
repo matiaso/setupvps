@@ -1,0 +1,10 @@
+services:
+  node-red:
+    image: nodered/node-red:5
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      NODE_RED_CREDENTIAL_SECRET: ${CREDENTIAL_SECRET}
+      NODE_RED_ADMIN_HASH: ${ADMIN_HASH}
+    volumes:
+      - ./data:/data

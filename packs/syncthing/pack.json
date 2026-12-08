@@ -1,0 +1,43 @@
+{
+  "id": "syncthing",
+  "name": "Syncthing Node",
+  "software": "Syncthing",
+  "category": "files",
+  "tagline": "An always-on device that keeps your folders in sync.",
+  "seo_title": "Self-host Syncthing on a VPS: an always-on sync node",
+  "seo_description": "Syncthing on your own server with a password-protected web GUI over HTTPS: an always-on node that keeps all your devices in sync.",
+  "groups": {
+    "Sync": [
+      "Syncthing"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Find this server's Device ID in Actions → Show ID and add it as a remote device on your computers and phones."
+  },
+  "links": [
+    {
+      "name": "Syncthing",
+      "sub": "sync"
+    }
+  ],
+  "about": "Syncthing keeps folders in sync between your devices, peer to peer and encrypted. An always-on VPS node means your devices stay in sync even when they're never online at the same time.",
+  "use_cases": [
+    "Keeping a laptop and desktop in sync",
+    "An off-site copy of important folders",
+    "Sharing a folder with a teammate"
+  ],
+  "getting_started": [
+    "Sign in at https://sync.{domain} with the username admin and the password from the setup screen.",
+    "Open Actions → Show ID and copy this server's Device ID.",
+    "Install Syncthing on your computer or phone (syncthing.net/downloads), choose Add Remote Device and paste the server's ID.",
+    "Back at https://sync.{domain}, accept the new device when it asks to connect.",
+    "Share a folder from your computer with the server and accept it at https://sync.{domain}: the server keeps a copy and passes changes on to your other devices.",
+    "On each of your devices, edit the server device and tick Introducer, so your devices find each other through the server."
+  ]
+}

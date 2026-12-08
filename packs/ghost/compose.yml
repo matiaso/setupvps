@@ -1,0 +1,29 @@
+services:
+  ghost:
+    image: ghost:6-alpine
+    restart: unless-stopped
+    environment:
+      url: https://blog.${DOMAIN}
+      NODE_ENV: production
+      database__client: mysql
+      database__connection__host: db
+      database__connection__user: ghost
+      database__connection__password: ${DB_PASSWORD}
+      database__connection__database: ghost
+      # Ghost asks for an emailed code on sign-in from a new device; there's no mail server yet.
+      security__staffDeviceVerification: "false"
+      TZ: ${TZ}
+    volumes:
+      - ./content:/var/lib/ghost/content
+    depends_on: [db]
+
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ghost
+      MYSQL_USER: ghost
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - ./mysql:/var/lib/mysql

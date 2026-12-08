@@ -1,0 +1,11 @@
+services:
+  portainer:
+    image: portainer/portainer-ce:lts
+    restart: unless-stopped
+    # -H: manage this server's Docker as the "local" environment. The admin user is created from
+    # the generated password on first start, so the "create the first user" page never opens.
+    command: -H unix:///var/run/docker.sock --admin-password-file /run/admin_password
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./data:/data
+      - ./.secrets/admin_password:/run/admin_password:ro

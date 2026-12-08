@@ -1,0 +1,8 @@
+vpn.{$DOMAIN} {
+	reverse_proxy wg-easy:51821
+}
+
+adblock.{$DOMAIN} {
+	redir / /admin/
+	reverse_proxy pihole:80
+}

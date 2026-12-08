@@ -1,0 +1,21 @@
+{
+  "id": "onlyoffice",
+  "name": "Office Suite",
+  "category": "productivity",
+  "tagline": "Edit documents, spreadsheets and slides together in the browser.",
+  "groups": {
+    "Office": [
+      "OnlyOffice Docs",
+      "Nextcloud"
+    ]
+  },
+  "min_ram_gb": 4,
+  "recommended_ram_gb": 8,
+  "status": "coming_soon",
+  "about": "OnlyOffice Docs lets people edit documents, spreadsheets and presentations together in the browser, with good Microsoft Office compatibility. Paired with Nextcloud for file storage.",
+  "use_cases": [
+    "Editing Word and Excel files in the browser",
+    "Real-time collaboration on documents",
+    "Replacing Google Docs"
+  ]
+}

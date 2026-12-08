@@ -1,0 +1,23 @@
+{
+  "id": "immich",
+  "name": "Photo Library",
+  "category": "media",
+  "tagline": "Google Photos replacement with phone backup, albums and search.",
+  "groups": {
+    "Photos": [
+      "Immich",
+      "PostgreSQL",
+      "Valkey",
+      "Machine learning"
+    ]
+  },
+  "min_ram_gb": 4,
+  "recommended_ram_gb": 6,
+  "status": "coming_soon",
+  "about": "Immich is a fast, self-hosted Google Photos alternative: automatic backup from your phone, albums, sharing, a map and face and object search powered by local machine learning.",
+  "use_cases": [
+    "Backing up your phone's photos and videos",
+    "A shared family photo library",
+    "Leaving Google Photos or iCloud"
+  ]
+}

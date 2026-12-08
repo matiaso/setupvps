@@ -1,0 +1,48 @@
+{
+  "id": "navidrome",
+  "name": "Music Server",
+  "software": "Navidrome",
+  "category": "media",
+  "tagline": "Stream your music collection to any device or Subsonic app.",
+  "seo_title": "Navidrome on a VPS in one click: stream your own music",
+  "seo_description": "Navidrome music server with a web uploader and HTTPS. Stream your collection to any browser or Subsonic app.",
+  "groups": {
+    "Music": [
+      "Navidrome",
+      "File Browser"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Upload music at the Files link (one folder per artist or album). Navidrome scans every 5 minutes. Any Subsonic app (Symfonium, play:Sub, DSub) can connect to https://music.<your domain>."
+  },
+  "links": [
+    {
+      "name": "Music",
+      "sub": "music"
+    },
+    {
+      "name": "Upload music",
+      "sub": "files"
+    }
+  ],
+  "about": "Navidrome streams your music collection to the browser and to any Subsonic-compatible app on your phone. This pack adds File Browser so you can upload albums from the browser; Navidrome picks them up automatically.",
+  "use_cases": [
+    "Your own Spotify for the music you own",
+    "Streaming FLAC and MP3 to your phone",
+    "Sharing a music library with family"
+  ],
+  "getting_started": [
+    "Open https://files.{domain} and sign in as admin with the password from the setup screen.",
+    "Upload your music, one folder per artist or album.",
+    "Within 5 minutes it appears in https://music.{domain}. Sign in there as admin too.",
+    "On your phone, install a Subsonic app (Symfonium, Substreamer or play:Sub) and add the server https://music.{domain}.",
+    "Create accounts for family in Navidrome's Users page."
+  ],
+  "nixos": "available"
+}

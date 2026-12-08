@@ -1,0 +1,20 @@
+{
+  "id": "coolify",
+  "name": "Coolify",
+  "category": "devops",
+  "tagline": "A self-hosted Heroku: deploy apps and databases from Git.",
+  "groups": {
+    "Platform": [
+      "Coolify"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Coolify is a self-hosted alternative to Heroku, Netlify and Vercel. Connect a Git repository and it builds and deploys your apps, databases and services, with automatic HTTPS.",
+  "use_cases": [
+    "Deploying side projects cheaply",
+    "Preview deployments for every branch",
+    "Hosting databases next to your apps"
+  ]
+}

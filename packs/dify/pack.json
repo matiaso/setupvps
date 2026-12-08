@@ -1,0 +1,23 @@
+{
+  "id": "dify",
+  "name": "Dify",
+  "category": "automation",
+  "tagline": "Build AI apps, agents and RAG pipelines visually.",
+  "groups": {
+    "AI": [
+      "Dify",
+      "PostgreSQL",
+      "Redis",
+      "Weaviate"
+    ]
+  },
+  "min_ram_gb": 4,
+  "recommended_ram_gb": 8,
+  "status": "coming_soon",
+  "about": "Dify is a platform for building AI applications: chatbots, agents and RAG pipelines over your documents, designed visually and published as an app or API.",
+  "use_cases": [
+    "A support chatbot over your docs",
+    "AI agents with tools",
+    "Internal AI apps for a team"
+  ]
+}

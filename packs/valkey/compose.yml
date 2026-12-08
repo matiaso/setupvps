@@ -1,0 +1,29 @@
+services:
+  valkey:
+    image: valkey/valkey:9
+    restart: unless-stopped
+    # valkey.conf (written by install.sh, kept across re-runs): TLS-only on 6379 for the internet,
+    # plain 6380 inside this Docker network only (phpRedisAdmin), password required on both.
+    command: ["valkey-server", "/etc/valkey/valkey.conf"]
+    environment:
+      TZ: ${TZ}
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./data:/data
+      - ./conf:/etc/valkey
+      - ./tls:/tls:ro
+
+  phpredisadmin:
+    image: erikdubbelboer/phpredisadmin:1
+    restart: unless-stopped
+    environment:
+      COOKIE_AUTH: "true"
+      ADMIN_USER: admin
+      ADMIN_PASS: ${ADMIN_PASSWORD}
+      REDIS_1_NAME: Valkey
+      REDIS_1_HOST: valkey
+      REDIS_1_PORT: "6380"
+      REDIS_1_AUTH: ${ADMIN_PASSWORD}
+      TZ: ${TZ}
+    depends_on: [valkey]

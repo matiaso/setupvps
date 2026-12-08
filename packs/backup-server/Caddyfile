@@ -1,0 +1,3 @@
+restic.{$DOMAIN} {
+	reverse_proxy rest-server:8000
+}

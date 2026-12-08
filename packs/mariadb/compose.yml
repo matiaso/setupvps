@@ -1,0 +1,30 @@
+services:
+  mariadb:
+    image: mariadb:12
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${ADMIN_PASSWORD}
+      MARIADB_AUTO_UPGRADE: "1"
+      TZ: ${TZ}
+    command:
+      - --ssl-cert=/tls/server.crt
+      - --ssl-key=/tls/server.key
+      # Every network connection must be encrypted (local socket connections are exempt).
+      - --require-secure-transport=ON
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mariadb:/var/lib/mysql
+      - ./tls:/tls:ro
+
+  adminer:
+    image: adminer:6
+    restart: unless-stopped
+    environment:
+      PHP_CLI_SERVER_WORKERS: "4"
+    volumes:
+      # Only this server's MariaDB can be chosen at login, and Adminer connects to it over TLS.
+      - ./adminer-plugins:/var/www/html/plugins-enabled:ro
+    depends_on: [mariadb]

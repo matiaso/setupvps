@@ -1,0 +1,8 @@
+invoice.{$DOMAIN} {
+	request_body {
+		max_size 64MB
+	}
+	root * /var/www/html/public
+	php_fastcgi app:9000
+	file_server
+}

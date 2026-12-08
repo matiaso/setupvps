@@ -1,0 +1,44 @@
+{
+  "id": "mattermost",
+  "name": "Team Chat",
+  "software": "Mattermost",
+  "category": "communication",
+  "tagline": "Slack-style team messaging with channels, threads and file sharing.",
+  "seo_title": "Install Mattermost on a VPS: self-hosted Slack alternative",
+  "seo_description": "Mattermost team chat on your own server with PostgreSQL and HTTPS. Channels, threads, file sharing and mobile apps.",
+  "groups": {
+    "Chat": [
+      "Mattermost",
+      "PostgreSQL"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 4,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Invite your team from the menu (Invite people). The desktop and mobile apps connect to https://chat.<your domain>."
+  },
+  "links": [
+    {
+      "name": "Mattermost",
+      "sub": "chat"
+    }
+  ],
+  "about": "Mattermost is open-source team chat in the style of Slack: channels, threads, direct messages, file sharing, and desktop and mobile apps. This pack sets it up with PostgreSQL, creates your admin account and a first team, so you can invite people right away.",
+  "use_cases": [
+    "Team chat without per-user pricing",
+    "Keeping internal conversations on your own server",
+    "A community or project workspace"
+  ],
+  "getting_started": [
+    "Sign in at https://chat.{domain} as admin. Your first team, \"My Team\", is ready.",
+    "Invite people from the main menu → Invite people and share the invite link.",
+    "Create channels for topics or projects with the + next to Channels.",
+    "Install the desktop and mobile apps and connect them to https://chat.{domain}.",
+    "For email notifications, add your mail provider's SMTP details in System Console → Environment → SMTP."
+  ],
+  "nixos": "available"
+}

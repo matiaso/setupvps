@@ -1,0 +1,44 @@
+{
+  "id": "invoiceninja",
+  "name": "Invoicing",
+  "software": "Invoice Ninja",
+  "category": "business",
+  "tagline": "Quotes, invoices, payments and expenses for your business.",
+  "seo_title": "Install Invoice Ninja on a VPS: self-hosted invoicing",
+  "seo_description": "Invoice Ninja on your own server with MariaDB and HTTPS. Send quotes and invoices, take payments, track expenses.",
+  "groups": {
+    "Billing": [
+      "Invoice Ninja",
+      "MariaDB"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "15 to 35 minutes on a brand-new server",
+  "result": {
+    "username": "admin@{domain}",
+    "password_key": "admin_password",
+    "note": "Log in with the email address above, then add your company details and create your first client and invoice."
+  },
+  "links": [
+    {
+      "name": "Invoice Ninja",
+      "sub": "invoice"
+    }
+  ],
+  "about": "Invoice Ninja handles quotes, invoices, recurring billing, payments and expenses for freelancers and small businesses. This pack sets it up with MariaDB and a Redis-compatible cache and creates your account, so you can add your company and send your first invoice.",
+  "use_cases": [
+    "Invoicing clients and tracking payments",
+    "Recurring billing for subscriptions",
+    "Quotes, expenses and time tracking"
+  ],
+  "getting_started": [
+    "Sign in at https://invoice.{domain} with the email admin@{domain} and the password from the setup screen.",
+    "Add your company name, logo and address in Settings → Company Details.",
+    "Create your first client in Clients → New Client.",
+    "Create an invoice in Invoices → New Invoice, then download the PDF or email it.",
+    "Accept online payments by connecting Stripe or PayPal in Settings → Payment Settings.",
+    "To email invoices from your own address, add your mail provider in Settings → Email Settings."
+  ]
+}

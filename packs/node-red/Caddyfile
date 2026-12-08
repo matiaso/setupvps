@@ -1,0 +1,3 @@
+nodered.{$DOMAIN} {
+	reverse_proxy node-red:1880
+}

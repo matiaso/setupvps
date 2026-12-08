@@ -1,0 +1,19 @@
+# S3 API (path-style): https://s3.<domain>
+s3.{$DOMAIN} {
+	reverse_proxy rustfs:9000
+}
+
+# Web console. RustFS serves its pages on the console port (9001) under /rustfs/console/; the
+# pages call STS (POST /), the admin API and S3 on their own origin, so everything else goes to the
+# API port. Only a browser opening the bare host is redirected to the console.
+console.{$DOMAIN} {
+	@home {
+		method GET
+		path /
+		header !Authorization
+	}
+	redir @home /rustfs/console/
+	@ui path /rustfs/console /rustfs/console/* /favicon.ico /apple-touch-icon*
+	reverse_proxy @ui rustfs:9001
+	reverse_proxy rustfs:9000
+}

@@ -1,0 +1,21 @@
+{
+	# Browsers send no SNI when connecting to a bare IP; serve the IP certificate then.
+	default_sni {$PUBLIC_IP}
+}
+
+# The bare IP (https://<ip>) redirects to the pack's main page. Let's Encrypt issues IP
+# certificates only on its short-lived profile; Caddy renews them automatically.
+{$PUBLIC_IP} {
+	tls {
+		issuer acme {
+			profile shortlived
+		}
+	}
+	redir {$HOME_URL}{uri}
+}
+
+# Unknown hostnames over plain HTTP also go to the main page.
+http:// {
+	redir {$HOME_URL}{uri}
+}
+

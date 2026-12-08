@@ -1,0 +1,142 @@
+# Media Pack: rendered and started by install.sh on the customer VPS.
+# Only Caddy publishes ports; everything else is reachable through it.
+name: mediapack
+
+x-common: &common
+  restart: unless-stopped
+  networks: [mediapack]
+
+x-lsio-env: &lsio-env
+  PUID: "1000"
+  PGID: "1000"
+  TZ: ${TZ:-Etc/UTC}
+
+services:
+  caddy:
+    <<: *common
+    image: caddy:2
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN}
+      PUBLIC_IP: ${PUBLIC_IP}
+    volumes:
+      - ./config/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./config/caddy/data:/data
+      - ./config/caddy/config:/config
+      - /var/lib/setupvps/sock:/run/setupvps   # backup agent socket
+
+  authelia:
+    <<: *common
+    image: authelia/authelia:4.39
+    volumes:
+      - ./config/authelia:/config
+
+  jellyfin:
+    <<: *common
+    image: jellyfin/jellyfin:latest
+    user: "1000:1000"
+    environment:
+      JELLYFIN_PublishedServerUrl: https://jellyfin.${DOMAIN}
+    volumes:
+      - ./config/jellyfin:/config
+      - ./cache/jellyfin:/cache
+      - ./data/media:/data/media:ro
+
+  seerr:
+    <<: *common
+    # Successor of Jellyseerr/Overseerr (Jellyseerr now reports itself as deprecated).
+    image: seerr/seerr:latest
+    init: true
+    environment:
+      TZ: ${TZ:-Etc/UTC}
+    volumes:
+      - ./config/seerr:/app/config
+
+  qbittorrent:
+    <<: *common
+    image: linuxserver/qbittorrent:latest
+    environment:
+      <<: *lsio-env
+      WEBUI_PORT: "8080"
+      TORRENTING_PORT: "6881"
+    ports: ["6881:6881", "6881:6881/udp"]
+    volumes:
+      - ./config/qbittorrent:/config
+      - ./data:/data   # whole tree: arr downloads in /data/torrents, manual ones in /data/media/downloads
+
+  prowlarr:
+    <<: *common
+    image: linuxserver/prowlarr:latest
+    environment: *lsio-env
+    volumes:
+      - ./config/prowlarr:/config
+
+  flaresolverr:
+    <<: *common
+    image: flaresolverr/flaresolverr:latest
+    environment:
+      LOG_LEVEL: info
+      TZ: ${TZ:-Etc/UTC}
+
+  sonarr:
+    <<: *common
+    image: linuxserver/sonarr:latest
+    environment: *lsio-env
+    volumes:
+      - ./config/sonarr:/config
+      - ./data:/data
+
+  radarr:
+    <<: *common
+    image: linuxserver/radarr:latest
+    environment: *lsio-env
+    volumes:
+      - ./config/radarr:/config
+      - ./data:/data
+
+  bazarr:
+    <<: *common
+    image: linuxserver/bazarr:latest
+    environment: *lsio-env
+    volumes:
+      - ./config/bazarr:/config
+      - ./data/media:/data/media
+
+  homepage:
+    <<: *common
+    image: gethomepage/homepage:latest
+    environment:
+      HOMEPAGE_ALLOWED_HOSTS: home.${DOMAIN},homepage:3000  # second one: Uptime Kuma health check
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - ./config/homepage:/app/config
+
+  uptime-kuma:
+    <<: *common
+    image: louislam/uptime-kuma:1
+    volumes:
+      - ./config/uptime-kuma:/app/data
+
+  filebrowser:
+    <<: *common
+    image: filebrowser/filebrowser:latest
+    user: "1000:1000"
+    # Authelia guards files.<domain>, so File Browser's own login is off.
+    command: ["--noauth", "--address=0.0.0.0", "--port=80", "--root=/srv", "--database=/database/filebrowser.db"]
+    volumes:
+      - ./data:/srv
+      - ./config/filebrowser:/database
+
+  watchtower:
+    <<: *common
+    # Maintained fork; containrrr/watchtower is archived and fails on current Docker API versions.
+    image: nickfedor/watchtower:latest
+    environment:
+      WATCHTOWER_CLEANUP: "true"
+      WATCHTOWER_SCHEDULE: "0 0 4 * * *"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+networks:
+  mediapack: {}

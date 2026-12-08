@@ -1,0 +1,42 @@
+{
+  "id": "node-red",
+  "name": "Node-RED",
+  "software": "Node-RED",
+  "category": "automation",
+  "tagline": "Flow-based automation for APIs, IoT and home automation.",
+  "seo_title": "Install Node-RED on a VPS in one click, secured with HTTPS",
+  "seo_description": "Node-RED with a password-protected editor and HTTPS on your own server. Wire up APIs, IoT devices and home automation.",
+  "groups": {
+    "Automation": [
+      "Node-RED"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "about": "Node-RED is flow-based programming in the browser: wire together APIs, devices and services by connecting nodes. It's popular for IoT and home automation. This pack protects the editor with your own admin password and gives your flows a public HTTPS address.",
+  "use_cases": [
+    "Home automation flows",
+    "IoT data collection",
+    "Quick API integrations"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "HTTP endpoints you build with \"http in\" nodes are public at https://nodered.<your domain>/<path>."
+  },
+  "links": [
+    {
+      "name": "Node-RED editor",
+      "sub": "nodered"
+    }
+  ],
+  "getting_started": [
+    "Sign in at https://nodered.{domain} as admin with the password from the setup screen.",
+    "Drag an inject node and a debug node onto the canvas, wire them together and click Deploy.",
+    "Build a web API: \"http in\" → your logic → \"http response\". It answers at https://nodered.{domain}/<path>.",
+    "Add more nodes (MQTT, databases, Telegram, Home Assistant…) in the menu → Manage palette.",
+    "Saved credentials are encrypted with a key kept on the server."
+  ]
+}

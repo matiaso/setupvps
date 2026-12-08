@@ -1,0 +1,51 @@
+{
+  "id": "vpn-adblock",
+  "name": "VPN with Ad Blocking",
+  "software": "Pi-hole",
+  "category": "networking",
+  "tagline": "WireGuard VPN that also blocks ads and trackers for every device.",
+  "seo_title": "WireGuard VPN + Pi-hole ad blocking on your own VPS",
+  "seo_description": "A WireGuard VPN that blocks ads and trackers on every device, with Pi-hole and QR-code setup for phones. Installed for you.",
+  "groups": {
+    "VPN": [
+      "WireGuard",
+      "wg-easy"
+    ],
+    "DNS": [
+      "Pi-hole"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "about": "A WireGuard VPN with Pi-hole as its DNS, so every connected phone and laptop gets ad and tracker blocking, including inside apps, wherever you are. Pi-hole only answers devices on the VPN: it is not an open DNS server on the internet.",
+  "use_cases": [
+    "Blocking ads on phones without an app",
+    "Tracker blocking for the whole family",
+    "Private DNS on public Wi-Fi"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Same login for the VPN page and for Pi-hole. Add a device in the VPN page and scan its QR code with the WireGuard app."
+  },
+  "links": [
+    {
+      "name": "VPN dashboard",
+      "sub": "vpn"
+    },
+    {
+      "name": "Pi-hole",
+      "sub": "adblock",
+      "path": "/admin/"
+    }
+  ],
+  "getting_started": [
+    "Sign in at https://vpn.{domain} as admin with the password from the setup screen.",
+    "Click New to add a client for each device, for example \"My phone\".",
+    "On a phone, install the WireGuard app, tap + → Scan from QR code and scan the code shown for that client. On a computer, import the client's configuration file.",
+    "Turn the tunnel on: ads and trackers are now blocked on that device, in browsers and in apps.",
+    "See what's blocked at https://adblock.{domain}/admin (same password). Allow a site there if it breaks."
+  ]
+}

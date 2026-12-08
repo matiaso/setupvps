@@ -1,0 +1,3 @@
+sync.{$DOMAIN} {
+	reverse_proxy syncthing:8384
+}

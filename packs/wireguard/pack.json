@@ -1,0 +1,43 @@
+{
+  "id": "wireguard",
+  "name": "WireGuard VPN",
+  "software": "WireGuard",
+  "category": "networking",
+  "tagline": "A private VPN with a web page to add devices by QR code.",
+  "seo_title": "Set up a WireGuard VPN on your own VPS in one click",
+  "seo_description": "Your own WireGuard VPN with wg-easy: add phones and laptops by QR code. No logs but yours, no monthly VPN subscription.",
+  "groups": {
+    "VPN": [
+      "WireGuard",
+      "wg-easy"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Add a client in the web page, then scan its QR code with the WireGuard app on your phone or import the file on your computer."
+  },
+  "links": [
+    {
+      "name": "VPN dashboard",
+      "sub": "vpn"
+    }
+  ],
+  "about": "WireGuard is a fast, modern VPN protocol. This pack runs it with wg-easy, a simple web page where you add a device and scan its QR code with the WireGuard app. Your traffic then leaves through your own server instead of a commercial VPN provider.",
+  "use_cases": [
+    "Safe browsing on public Wi-Fi",
+    "Reaching your home or office network remotely",
+    "Your own VPN instead of a subscription"
+  ],
+  "getting_started": [
+    "Sign in at https://vpn.{domain} as admin with the password from the setup screen.",
+    "Click New to add a client for each device, for example \"My phone\".",
+    "On a phone, install the WireGuard app, tap + → Scan from QR code and scan the code shown for that client.",
+    "On a computer, download the client's configuration file and import it in the WireGuard app.",
+    "Turn the tunnel on. Your traffic now leaves through your server; check that a \"what is my IP\" site shows your server's IP."
+  ]
+}

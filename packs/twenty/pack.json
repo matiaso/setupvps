@@ -1,0 +1,22 @@
+{
+  "id": "twenty",
+  "name": "CRM",
+  "category": "business",
+  "tagline": "A modern CRM for contacts, companies and deals.",
+  "groups": {
+    "CRM": [
+      "Twenty",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Twenty is a modern open-source CRM for managing contacts, companies, deals and tasks, with a fast spreadsheet-like interface.",
+  "use_cases": [
+    "Tracking leads and deals",
+    "A shared contact database for a team",
+    "Replacing Salesforce or HubSpot"
+  ]
+}

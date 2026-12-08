@@ -1,0 +1,149 @@
+{
+ "_about": "Release order for the daily pack job (ops/daily-pack.sh). It takes the first pack that is still coming_soon, fits the test server and isn't blocked.",
+ "packs": [
+  {
+   "id": "xray",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "static-site",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "ghost",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "portainer",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "node-red",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "vpn-adblock",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "postgres",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "mariadb",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "valkey",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "syncthing",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "backup-server",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "object-storage",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "headscale",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "matomo",
+   "min_ram_gb": 1
+  },
+  {
+   "id": "metabase",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "authentik",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "twenty",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "outline",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "chatwoot",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "odoo",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "matrix",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "coolify",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "dokploy",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "affine",
+   "min_ram_gb": 2
+  },
+  {
+   "id": "immich",
+   "min_ram_gb": 4
+  },
+  {
+   "id": "minecraft",
+   "min_ram_gb": 2,
+   "blocked": "Needs the customer to accept Mojang's EULA during setup (setup flow has no such step yet)."
+  },
+  {
+   "id": "jitsi",
+   "min_ram_gb": 4
+  },
+  {
+   "id": "plane",
+   "min_ram_gb": 4
+  },
+  {
+   "id": "onlyoffice",
+   "min_ram_gb": 4,
+   "note": "Bundles Nextcloud + OnlyOffice; heavier test."
+  },
+  {
+   "id": "dify",
+   "min_ram_gb": 4
+  },
+  {
+   "id": "erpnext",
+   "min_ram_gb": 4
+  },
+  {
+   "id": "gitlab",
+   "min_ram_gb": 8
+  },
+  {
+   "id": "ai-chat",
+   "min_ram_gb": 8
+  },
+  {
+   "id": "plex",
+   "min_ram_gb": 2,
+   "blocked": "Needs a Plex claim token from the customer (setup flow has no such step yet)."
+  },
+  {
+   "id": "mail-server",
+   "min_ram_gb": 2,
+   "blocked": "Needs the customer's own domain and an open outbound port 25."
+  }
+ ]
+}

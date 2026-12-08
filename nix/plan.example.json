@@ -1,0 +1,7 @@
+{
+  "domain": "1-2-3-4.sslip.io",
+  "services": ["nextcloud", "vaultwarden", "gitea"],
+  "packages": ["ripgrep", "jq", "btop", "tmux"],
+  "ssh_keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExampleExampleExampleExampleExampleExample0 customer"],
+  "acme_email": "acme@setupvps.co"
+}

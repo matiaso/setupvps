@@ -1,0 +1,43 @@
+{
+  "id": "n8n",
+  "name": "Workflow Automation",
+  "software": "n8n",
+  "category": "automation",
+  "tagline": "Connect apps and automate workflows with a visual editor.",
+  "seo_title": "Self-host n8n on a VPS in one click: unlimited workflows",
+  "seo_description": "n8n with PostgreSQL and HTTPS on your own server: no per-execution pricing, your data stays with you. Ready to build in minutes.",
+  "groups": {
+    "Automation": [
+      "n8n",
+      "PostgreSQL"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin@{domain}",
+    "password_key": "admin_password",
+    "note": "Log in with the email address above. Webhooks are reachable at https://n8n.<your domain>/webhook/…"
+  },
+  "links": [
+    {
+      "name": "n8n",
+      "sub": "n8n"
+    }
+  ],
+  "about": "n8n is a workflow automation tool with a visual editor and hundreds of integrations, as a self-hosted alternative to Zapier and Make. It can also run AI agents and custom code. This pack sets it up with PostgreSQL and creates your owner account, so you can build your first workflow right away.",
+  "use_cases": [
+    "Connecting your apps without code",
+    "Automating reports, alerts and data syncs",
+    "Building AI agents and webhooks"
+  ],
+  "getting_started": [
+    "Sign in at https://n8n.{domain} with the email admin@{domain} and the password from the setup screen.",
+    "Create a workflow and add a trigger, such as a schedule or a webhook.",
+    "Connect your apps in Credentials, then add their nodes to the workflow.",
+    "Webhook triggers get a public URL like https://n8n.{domain}/webhook/<path>.",
+    "Publish the workflow so it runs automatically."
+  ]
+}

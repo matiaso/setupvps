@@ -1,0 +1,17 @@
+services:
+  syncthing:
+    image: syncthing/syncthing:2
+    restart: unless-stopped
+    hostname: syncthing-vps          # the device name your other devices see
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: ${TZ}
+      STGUIAPIKEY: ${API_KEY}        # fixed REST API key, used by install.sh
+      STNOUPGRADE: "1"               # the image is updated by pulling, not by self-upgrade
+    volumes:
+      - ./data:/var/syncthing
+    ports:
+      - "22000:22000/tcp"            # sync protocol (TCP)
+      - "22000:22000/udp"            # sync protocol (QUIC)
+      - "127.0.0.1:8384:8384"        # web GUI / REST API for install.sh only; the public GUI goes through Caddy

@@ -1,0 +1,44 @@
+{
+  "id": "odoo",
+  "name": "Odoo",
+  "software": "Odoo",
+  "category": "business",
+  "tagline": "ERP with CRM, sales, inventory, accounting and more.",
+  "seo_title": "Install Odoo 19 on a VPS in one click: free Community ERP",
+  "seo_description": "Odoo 19 Community with PostgreSQL and HTTPS on your own server: CRM, sales, inventory and accounting, admin login ready.",
+  "groups": {
+    "ERP": [
+      "Odoo 19 Community",
+      "PostgreSQL"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "available",
+  "about": "Odoo is an all-in-one business suite: CRM, sales, inventory, invoicing, accounting, website and more, in modules you switch on as you need them. This pack installs Odoo 19 Community with PostgreSQL, creates your database and admin login, and hides the database manager so nobody else can create or delete databases.",
+  "use_cases": [
+    "Running sales and inventory",
+    "Accounting and invoicing",
+    "An ERP for a small business"
+  ],
+  "estimate": "15 to 35 minutes on a brand-new server",
+  "result": {
+    "username": "admin@{domain}",
+    "password_key": "admin_password",
+    "note": "Sign in with the email address above, then install the apps you need from the Apps menu."
+  },
+  "links": [
+    {
+      "name": "Odoo",
+      "sub": "odoo"
+    }
+  ],
+  "getting_started": [
+    "Sign in at https://odoo.{domain} with the email admin@{domain} and the password from the setup screen.",
+    "Open Apps and install what you need, for example CRM, Sales, Inventory or Invoicing.",
+    "In Settings → Companies, set your company name, address, currency and logo.",
+    "Invite your team in Settings → Users & Companies → Users.",
+    "To send emails (quotes, invoices), add your mail server in Settings → Technical → Outgoing Mail Servers (enable developer mode first).",
+    "Extra community modules go in /opt/odoo/addons on the server; restart Odoo and update the Apps list."
+  ]
+}

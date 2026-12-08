@@ -1,0 +1,43 @@
+{
+  "id": "postgres",
+  "name": "PostgreSQL",
+  "software": "PostgreSQL",
+  "category": "data",
+  "tagline": "A managed-feeling PostgreSQL server with a web admin.",
+  "seo_title": "PostgreSQL server on a VPS: SSL + pgAdmin in one click",
+  "seo_description": "PostgreSQL 18 with a real SSL certificate, password-only remote access and pgAdmin, on a VPS you own. Connect from anywhere.",
+  "groups": {
+    "Database": [
+      "PostgreSQL",
+      "pgAdmin"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "about": "A PostgreSQL 18 server for your apps, reachable from anywhere over encrypted connections with a trusted certificate, and pgAdmin in the browser for managing databases, users and queries. Unencrypted connections from the internet are refused.",
+  "use_cases": [
+    "A database for your applications",
+    "A shared development database",
+    "Learning and testing SQL"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "postgres",
+    "password_key": "admin_password",
+    "note": "Connect to db.<your domain>, port 5432, user postgres, with sslmode=verify-full (or require). pgAdmin's login is admin@<your domain> with the same password."
+  },
+  "links": [
+    {
+      "name": "pgAdmin",
+      "sub": "pgadmin"
+    }
+  ],
+  "getting_started": [
+    "Connect from your app or a tool like DBeaver: host db.{domain}, port 5432, user postgres, the password from the setup screen, SSL mode verify-full.",
+    "Or use a connection string: postgresql://postgres:<password>@db.{domain}:5432/postgres?sslmode=verify-full",
+    "Sign in to pgAdmin at https://pgadmin.{domain} with the email admin@{domain} and the same password. The server is already listed under Servers.",
+    "Create a database and a user for each app instead of sharing the postgres superuser.",
+    "Back up regularly with the Backups page, or with pg_dump."
+  ]
+}

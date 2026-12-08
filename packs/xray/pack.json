@@ -1,0 +1,50 @@
+{
+  "id": "xray",
+  "name": "Xray VPN",
+  "software": "Xray",
+  "category": "networking",
+  "status": "available",
+  "tagline": "A VPN that looks like normal HTTPS traffic, built for networks that block ordinary VPNs.",
+  "seo_title": "Xray VLESS Reality VPN on your own VPS: one-click 3x-ui",
+  "seo_description": "Xray with VLESS + Reality and the 3x-ui panel: a VPN that looks like normal HTTPS traffic, for networks that block VPNs.",
+  "groups": {
+    "VPN": [
+      "Xray (VLESS + Reality)",
+      "3x-ui panel"
+    ],
+    "Included": [
+      "Automatic HTTPS for the panel",
+      "Firewall and Fail2ban"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "about": "Xray is a proxy and VPN core that's popular where VPNs are blocked. This pack sets it up with VLESS and Reality on port 443: to anyone watching the network, your connection looks like a normal HTTPS visit to an ordinary website, so it's much harder to detect and block than WireGuard or OpenVPN. You manage it from 3x-ui, a web panel where you add a client per device and scan its QR code. Setup creates the first connection for you, with its keys, and picks the site it imitates by testing which ones respond fastest from your server.",
+  "use_cases": [
+    "Reliable access on networks that block VPNs",
+    "Private browsing when travelling",
+    "Sharing a fast, private connection with family"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "The panel is on port 8443. Your first connection is ready: open Inbounds, expand \"Reality\" and scan the client's QR code. Port 443 belongs to the VPN: opening it in a browser shows an error page from the site the VPN imitates, which is normal."
+  },
+  "links": [
+    {
+      "name": "Xray panel",
+      "sub": "xray",
+      "port": 8443,
+      "path": "/"
+    }
+  ],
+  "getting_started": [
+    "Open the panel at https://xray.{domain}:8443 and sign in as admin with the password from the setup screen.",
+    "Go to Inbounds. Your connection, \"Reality\" on port 443, is ready with one client called first-device.",
+    "Install a client app: v2rayNG or Hiddify on Android, Streisand, V2Box or Hiddify on iPhone, Hiddify or v2rayN on a computer.",
+    "In the panel, expand \"Reality\", click the QR icon next to first-device and scan it with the app (or copy the link and import it).",
+    "Add one client per person or device with the + in the Reality row, so you can see each one's traffic and switch it off separately.",
+    "Connect in the app, then check that a \"what is my IP\" site shows your server's IP."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "chatwoot",
+  "name": "Customer Support",
+  "category": "business",
+  "tagline": "Shared inbox for website chat, email and social channels.",
+  "groups": {
+    "Support": [
+      "Chatwoot",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Chatwoot is a shared customer-support inbox for website live chat, email, WhatsApp and social channels, with canned responses and reports.",
+  "use_cases": [
+    "Live chat on your website",
+    "A shared support inbox for a team",
+    "Replacing Intercom or Zendesk"
+  ]
+}

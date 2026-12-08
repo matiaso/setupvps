@@ -1,0 +1,51 @@
+{
+  "id": "ghost",
+  "name": "Ghost Blog",
+  "software": "Ghost",
+  "category": "web",
+  "tagline": "A fast publishing platform for blogs and newsletters.",
+  "seo_title": "Install Ghost on a VPS in one click: blog and newsletter",
+  "seo_description": "Ghost 6 with MySQL and HTTPS on your own server, owner account ready. Publish posts and newsletters without Ghost(Pro) fees.",
+  "groups": {
+    "Website": [
+      "Ghost",
+      "MySQL"
+    ],
+    "Included": [
+      "Automatic HTTPS"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "about": "Ghost is a fast, modern publishing platform built for blogs, magazines and paid newsletters. It has a clean editor, built-in memberships and email newsletters, and themes that load quickly. This pack sets it up with MySQL and creates your owner account, so nobody else can claim the blog.",
+  "use_cases": [
+    "A personal or company blog",
+    "A paid newsletter with memberships",
+    "An independent publication"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin@{domain}",
+    "password_key": "admin_password",
+    "note": "Sign in to Ghost Admin at https://blog.<your domain>/ghost with the email address above."
+  },
+  "links": [
+    {
+      "name": "Blog",
+      "sub": "blog"
+    },
+    {
+      "name": "Ghost Admin",
+      "sub": "blog",
+      "path": "/ghost/"
+    }
+  ],
+  "getting_started": [
+    "Sign in at https://blog.{domain}/ghost with the email admin@{domain} and the password from the setup screen.",
+    "In Settings → General, set your site title and description, then change your email address in your staff profile.",
+    "Write your first post with the + button and publish it: it's live at https://blog.{domain}.",
+    "Pick or upload a theme in Settings → Design & branding.",
+    "To send newsletters and sign-in emails, add an email service (for example Mailgun) in Ghost's mail settings: Ghost doesn't send email until you do."
+  ]
+}

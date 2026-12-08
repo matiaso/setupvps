@@ -1,0 +1,21 @@
+{
+  "id": "matomo",
+  "name": "Matomo Analytics",
+  "category": "data",
+  "tagline": "Full Google Analytics alternative with goals and e-commerce.",
+  "groups": {
+    "Analytics": [
+      "Matomo",
+      "MariaDB"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "coming_soon",
+  "about": "Matomo is a full-featured Google Analytics alternative with goals, funnels, e-commerce tracking and heatmaps, with all data kept on your server.",
+  "use_cases": [
+    "Detailed analytics for marketing teams",
+    "E-commerce conversion tracking",
+    "Analytics that meet strict privacy rules"
+  ]
+}

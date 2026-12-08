@@ -1,0 +1,10 @@
+{$DOMAIN} {
+	request_body {
+		max_size 256MB
+	}
+	reverse_proxy wordpress:80
+}
+
+www.{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}

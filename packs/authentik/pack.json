@@ -1,0 +1,22 @@
+{
+  "id": "authentik",
+  "name": "Authentik SSO",
+  "category": "networking",
+  "tagline": "Single sign-on and user management for all your apps.",
+  "groups": {
+    "Identity": [
+      "Authentik",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Authentik is an identity provider that adds single sign-on, multi-factor authentication and user management in front of your apps, using OIDC, SAML or a proxy.",
+  "use_cases": [
+    "One login for all your self-hosted apps",
+    "Adding 2FA to apps that lack it",
+    "Managing users for a small company"
+  ]
+}

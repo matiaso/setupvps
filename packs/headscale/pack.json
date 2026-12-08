@@ -1,0 +1,21 @@
+{
+  "id": "headscale",
+  "name": "Headscale",
+  "category": "networking",
+  "tagline": "A self-hosted Tailscale control server for your private network.",
+  "groups": {
+    "Mesh VPN": [
+      "Headscale",
+      "Headplane UI"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "coming_soon",
+  "about": "Headscale is an open-source, self-hosted implementation of the Tailscale control server. Use the official Tailscale apps to connect your devices into a private mesh network you control.",
+  "use_cases": [
+    "A private network between home, office and cloud",
+    "Remote access without opening ports",
+    "Replacing a Tailscale subscription"
+  ]
+}

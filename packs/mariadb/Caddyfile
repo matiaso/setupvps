@@ -1,0 +1,9 @@
+adminer.{$DOMAIN} {
+	reverse_proxy adminer:8080
+}
+
+# Caddy gets the db.<domain> certificate; sync-cert.sh hands it to MariaDB (port 3306), so
+# clients can connect with full certificate verification.
+db.{$DOMAIN} {
+	redir https://adminer.{$DOMAIN}{uri}
+}

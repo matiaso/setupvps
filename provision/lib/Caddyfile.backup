@@ -1,0 +1,6 @@
+
+# Backup agent (setupvps): backup and restore from the customer's browser. It answers only with
+# the token the customer's browser holds. Port 443, or BACKUP_PORT when a pack uses 443 itself.
+backup.{$DOMAIN}:{$BACKUP_PORT:443} {
+	reverse_proxy unix//run/setupvps/backup.sock
+}

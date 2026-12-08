@@ -1,0 +1,21 @@
+{
+  "id": "metabase",
+  "name": "Business Intelligence",
+  "category": "data",
+  "tagline": "Dashboards and questions on top of your databases.",
+  "groups": {
+    "BI": [
+      "Metabase",
+      "PostgreSQL"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Metabase lets anyone ask questions of your data and build dashboards without writing SQL, connected to PostgreSQL, MySQL and many other databases.",
+  "use_cases": [
+    "Business dashboards",
+    "Self-serve reporting for a team",
+    "Exploring a production database safely"
+  ]
+}

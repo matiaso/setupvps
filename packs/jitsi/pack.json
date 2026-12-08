@@ -1,0 +1,20 @@
+{
+  "id": "jitsi",
+  "name": "Video Meetings",
+  "category": "communication",
+  "tagline": "Private video calls in the browser, no accounts needed.",
+  "groups": {
+    "Video": [
+      "Jitsi Meet"
+    ]
+  },
+  "min_ram_gb": 4,
+  "recommended_ram_gb": 8,
+  "status": "coming_soon",
+  "about": "Jitsi Meet runs video calls in the browser with no accounts or downloads needed for guests. Hosting it yourself keeps your calls private and free of time limits.",
+  "use_cases": [
+    "Team stand-ups and client calls",
+    "Online classes or workshops",
+    "Private family video calls"
+  ]
+}

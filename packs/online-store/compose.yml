@@ -1,0 +1,53 @@
+x-wp-env: &wp-env
+  WORDPRESS_DB_HOST: db
+  WORDPRESS_DB_USER: wordpress
+  WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+  WORDPRESS_DB_NAME: wordpress
+  # Written into wp-config.php on first start: object cache in Valkey, WP-Cron run by the "cron"
+  # service every minute (orders, emails and scheduled sales don't wait for a visitor).
+  WORDPRESS_CONFIG_EXTRA: |
+    define('WP_MEMORY_LIMIT', '256M');
+    define('WP_REDIS_HOST', 'valkey');
+    define('WP_REDIS_PREFIX', 'shop:');
+    define('DISABLE_WP_CRON', true);
+
+services:
+  wordpress:
+    image: wordpress:php8.4-apache
+    restart: unless-stopped
+    environment: *wp-env
+    volumes:
+      - ./wordpress:/var/www/html
+      - ./php-uploads.ini:/usr/local/etc/php/conf.d/uploads.ini:ro
+    depends_on: [db, valkey]
+
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - ./db:/var/lib/mysql
+
+  valkey:
+    image: valkey/valkey:9-alpine
+    restart: unless-stopped
+    command: ["valkey-server", "--maxmemory", "96mb", "--maxmemory-policy", "allkeys-lru", "--save", ""]
+
+  cron:
+    image: busybox:1
+    restart: unless-stopped
+    command: ["sh", "-c", "while true; do wget -q -O /dev/null -T 300 http://wordpress/wp-cron.php || true; sleep 60; done"]
+    depends_on: [wordpress]
+
+  # One-off WP-CLI, used by install.sh:  docker compose --profile tools run --rm cli wp ...
+  cli:
+    image: wordpress:cli-php8.4
+    profiles: [tools]
+    user: "33:33"
+    environment: *wp-env
+    volumes:
+      - ./wordpress:/var/www/html

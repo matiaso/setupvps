@@ -1,0 +1,6 @@
+chat.{$DOMAIN} {
+	request_body {
+		max_size 100MB
+	}
+	reverse_proxy mattermost:8065
+}

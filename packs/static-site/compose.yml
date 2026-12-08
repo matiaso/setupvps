@@ -1,0 +1,15 @@
+services:
+  # Caddy (from caddy.yml) serves the website straight from ./site.
+  caddy:
+    volumes:
+      - ./site:/srv/site:ro
+
+  filebrowser:
+    image: filebrowser/filebrowser:v2
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - ./site:/srv
+      - ./filebrowser/database:/database
+      - ./filebrowser/config:/config

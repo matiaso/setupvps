@@ -1,0 +1,50 @@
+{
+  "id": "nextcloud",
+  "name": "Nextcloud",
+  "software": "Nextcloud",
+  "category": "files",
+  "tagline": "Your own Dropbox and Google Drive: files, sharing, calendar and contacts.",
+  "seo_title": "Install Nextcloud on a VPS in one click: your own cloud",
+  "seo_description": "Nextcloud with PostgreSQL, Redis and HTTPS on your own server. Replace Google Drive and Dropbox: files, calendar, contacts.",
+  "groups": {
+    "Cloud": [
+      "Nextcloud",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "Included": [
+      "Automatic HTTPS",
+      "Background jobs"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 4,
+  "status": "available",
+  "estimate": "15 to 35 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Install the Nextcloud app on your phone and computer and sign in with the server address https://cloud.<your domain>."
+  },
+  "links": [
+    {
+      "name": "Nextcloud",
+      "sub": "cloud"
+    }
+  ],
+  "about": "Nextcloud is the best-known self-hosted alternative to Google Drive, Dropbox and iCloud. Sync files across your computer and phone, share folders with a link, and keep your calendar and contacts on your own server. This pack sets it up with PostgreSQL, a Redis-compatible cache and background jobs, which Nextcloud recommends for good performance.",
+  "use_cases": [
+    "Replacing Google Drive or Dropbox",
+    "Sharing files with clients or family",
+    "Syncing calendars and contacts"
+  ],
+  "getting_started": [
+    "Sign in at https://cloud.{domain} as admin with the password from the setup screen.",
+    "Create an account for each person in the top-right menu → Accounts.",
+    "Install the desktop client from nextcloud.com/install and the phone app, and sign in with the server address https://cloud.{domain}.",
+    "Share a folder with anyone: open Files, click the share icon and create a link (optionally with a password and expiry date).",
+    "Sync calendar and contacts: on iPhone add a CalDAV/CardDAV account with server cloud.{domain}; on Android use DAVx⁵.",
+    "Add apps such as Talk, Notes or Deck from the top-right menu → Apps."
+  ],
+  "nixos": "available"
+}

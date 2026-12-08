@@ -1,0 +1,19 @@
+services:
+  # 3x-ui: web panel for Xray. Xray serves VLESS + Reality on port 443 (published directly,
+  # not through Caddy); the panel listens on 2053 inside the network and Caddy serves it on 8443.
+  xui:
+    image: ghcr.io/mhsanaei/3x-ui:latest
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      XUI_ENABLE_FAIL2BAN: "false"    # the host runs Fail2ban; the in-container one needs NET_ADMIN
+    volumes:
+      - ./db:/etc/x-ui
+    ports:
+      - "443:443/tcp"
+
+  # Xray owns 443, so Caddy only publishes 80 (certificates) and 8443 (the panel).
+  caddy:
+    ports: !override
+      - "80:80"
+      - "8443:8443"

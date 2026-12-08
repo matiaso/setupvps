@@ -1,0 +1,80 @@
+{
+	# Browsers send no SNI when connecting to a bare IP; serve the IP certificate then.
+	default_sni {$PUBLIC_IP}
+}
+
+# Jellyfin and Seerr (requests.) stay outside Authelia so TV apps and end users can log in directly.
+(protected) {
+	forward_auth authelia:9091 {
+		uri /api/authz/forward-auth
+		copy_headers Remote-User Remote-Groups Remote-Email Remote-Name
+	}
+}
+
+# The server's bare IP (https://<ip>) redirects to the dashboard. Let's Encrypt only issues
+# IP certificates on its short-lived (~6 day) profile; Caddy renews them automatically.
+{$PUBLIC_IP} {
+	tls {
+		issuer acme {
+			profile shortlived
+		}
+	}
+	redir https://home.{$DOMAIN}{uri}
+}
+
+# Any other unknown hostname over plain HTTP also goes to the dashboard.
+http:// {
+	redir https://home.{$DOMAIN}{uri}
+}
+
+auth.{$DOMAIN} {
+	reverse_proxy authelia:9091
+}
+
+jellyfin.{$DOMAIN} {
+	reverse_proxy jellyfin:8096
+}
+
+requests.{$DOMAIN} {
+	reverse_proxy seerr:5055
+}
+
+home.{$DOMAIN} {
+	import protected
+	reverse_proxy homepage:3000
+}
+
+qbit.{$DOMAIN} {
+	import protected
+	reverse_proxy qbittorrent:8080
+}
+
+prowlarr.{$DOMAIN} {
+	import protected
+	reverse_proxy prowlarr:9696
+}
+
+sonarr.{$DOMAIN} {
+	import protected
+	reverse_proxy sonarr:8989
+}
+
+radarr.{$DOMAIN} {
+	import protected
+	reverse_proxy radarr:7878
+}
+
+bazarr.{$DOMAIN} {
+	import protected
+	reverse_proxy bazarr:6767
+}
+
+status.{$DOMAIN} {
+	import protected
+	reverse_proxy uptime-kuma:3001
+}
+
+files.{$DOMAIN} {
+	import protected
+	reverse_proxy filebrowser:80
+}

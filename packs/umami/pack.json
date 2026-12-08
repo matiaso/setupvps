@@ -1,0 +1,44 @@
+{
+  "id": "umami",
+  "name": "Website Analytics",
+  "software": "Umami",
+  "category": "data",
+  "tagline": "Privacy-friendly, cookie-free website analytics.",
+  "seo_title": "Self-host Umami analytics on a VPS: cookie-free, one click",
+  "seo_description": "Umami with PostgreSQL and HTTPS on your own server: privacy-friendly analytics with no cookie banner needed.",
+  "groups": {
+    "Analytics": [
+      "Umami",
+      "PostgreSQL"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Add your website in Settings → Websites, then paste the tracking snippet into your site."
+  },
+  "links": [
+    {
+      "name": "Analytics",
+      "sub": "analytics"
+    }
+  ],
+  "about": "Umami is simple, privacy-friendly website analytics: page views, visitors, referrers and events, without cookies, so you don't need a cookie banner for it. This pack sets it up with PostgreSQL and replaces the default admin password.",
+  "use_cases": [
+    "Google Analytics replacement",
+    "Cookie-free analytics for GDPR compliance",
+    "Analytics for many sites from one dashboard"
+  ],
+  "getting_started": [
+    "Sign in at https://analytics.{domain} as admin with the password from the setup screen.",
+    "Add your site in Settings → Websites → Add website.",
+    "Copy the tracking code shown for it and paste it into the <head> of your website.",
+    "Visit your site: the visit appears in the Realtime view within seconds.",
+    "Add teammates in Settings → Users."
+  ],
+  "nixos": "available"
+}

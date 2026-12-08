@@ -1,0 +1,58 @@
+{
+  "id": "online-store",
+  "name": "Online Store",
+  "software": "WooCommerce",
+  "category": "web",
+  "tagline": "Your own online shop with WooCommerce: products, cart, checkout and orders.",
+  "seo_title": "WooCommerce on a VPS in one click: your own online store",
+  "seo_description": "Start an online shop on your own server: WordPress, WooCommerce, Storefront, cache and HTTPS. No monthly platform fees.",
+  "groups": {
+    "Store": [
+      "WooCommerce",
+      "WordPress",
+      "Storefront theme"
+    ],
+    "Speed": [
+      "Valkey object cache",
+      "MariaDB"
+    ],
+    "Included": [
+      "Automatic HTTPS",
+      "Firewall and Fail2ban"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Your store is in \"coming soon\" mode until you launch it: visitors see a holding page, you see the real store."
+  },
+  "links": [
+    {
+      "name": "Store",
+      "sub": ""
+    },
+    {
+      "name": "Store admin",
+      "sub": "",
+      "path": "/wp-admin/admin.php?page=wc-admin"
+    }
+  ],
+  "about": "An online shop you own, with no monthly platform fee or commission on your sales. This pack installs WooCommerce, the most used e-commerce software on the web, on WordPress with the Storefront theme, creates the shop, cart, checkout and account pages, and speeds it up with an object cache and a real background scheduler for orders and emails. Your store stays in coming-soon mode until you launch it.",
+  "use_cases": [
+    "Selling physical products with shipping",
+    "Digital downloads and online courses",
+    "A shop next to your existing website or blog"
+  ],
+  "getting_started": [
+    "Sign in at https://{domain}/wp-admin as admin with the password from the setup screen, then open WooCommerce → Home and follow its setup list.",
+    "Set your store address, currency and taxes in WooCommerce → Settings → General and Tax.",
+    "Add products in Products → Add New: name, price, photos and stock.",
+    "Turn on payments in WooCommerce → Settings → Payments (Stripe, PayPal or bank transfer) and set up shipping zones.",
+    "Install an SMTP plugin (for example WP Mail SMTP) so order emails reach your customers.",
+    "Launch the store in WooCommerce → Settings → Site visibility → Live. Using your own domain? Point its A record to the server and change both addresses in Settings → General."
+  ]
+}

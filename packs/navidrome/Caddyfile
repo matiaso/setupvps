@@ -1,0 +1,10 @@
+music.{$DOMAIN} {
+	reverse_proxy navidrome:4533
+}
+
+files.{$DOMAIN} {
+	request_body {
+		max_size 2GB
+	}
+	reverse_proxy filebrowser:80
+}

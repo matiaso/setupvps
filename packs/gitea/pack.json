@@ -1,0 +1,47 @@
+{
+  "id": "gitea",
+  "name": "Git Server",
+  "software": "Gitea",
+  "category": "devops",
+  "tagline": "Private Git hosting with issues, pull requests and CI.",
+  "seo_title": "Install Gitea on a VPS in one click: private Git + CI",
+  "seo_description": "Your own GitHub-style Git server: Gitea with PostgreSQL, Actions runner and HTTPS, ready to push to in minutes.",
+  "groups": {
+    "Git": [
+      "Gitea",
+      "PostgreSQL"
+    ],
+    "CI": [
+      "Gitea Actions runner"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "gitadmin",
+    "password_key": "admin_password",
+    "note": "Clone over HTTPS, or over SSH on port 2222: git clone ssh://git@git.<your domain>:2222/<user>/<repo>.git"
+  },
+  "links": [
+    {
+      "name": "Gitea",
+      "sub": "git"
+    }
+  ],
+  "about": "Gitea is a lightweight, self-hosted Git service with repositories, issues, pull requests, packages and a built-in CI system compatible with GitHub Actions workflows. This pack sets it up with PostgreSQL, Git over SSH on port 2222 and a registered CI runner, so your workflows run right away.",
+  "use_cases": [
+    "Private repositories for a team",
+    "CI pipelines with GitHub Actions syntax",
+    "A mirror of your GitHub projects"
+  ],
+  "getting_started": [
+    "Sign in at https://git.{domain} as gitadmin with the password from the setup screen.",
+    "Add your SSH key in Settings → SSH / GPG Keys.",
+    "Create a repository, then push to it: git remote add origin ssh://git@git.{domain}:2222/gitadmin/<repo>.git",
+    "Add CI: commit a workflow in .gitea/workflows/ using GitHub Actions syntax. The built-in runner picks it up.",
+    "Sign-up is closed. Create accounts for your team in Site Administration → User Accounts."
+  ],
+  "nixos": "available"
+}

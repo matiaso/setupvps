@@ -1,0 +1,43 @@
+{
+  "id": "valkey",
+  "name": "Valkey Cache",
+  "software": "Valkey",
+  "category": "data",
+  "tagline": "Redis-compatible in-memory cache and queue.",
+  "seo_title": "Self-host Valkey on a VPS: your own Redis-compatible cache",
+  "seo_description": "Valkey 9 with TLS, a password and a web admin on your own server. A Redis-compatible cache and queue, ready for your apps.",
+  "groups": {
+    "Cache": [
+      "Valkey",
+      "phpRedisAdmin"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "about": "Valkey is the open-source, Redis-compatible in-memory data store: use it as a cache, a session store or a job queue for your apps. This pack runs Valkey 9 reachable from anywhere over encrypted connections with a trusted certificate and a generated password, saves data to disk, and adds phpRedisAdmin in the browser for browsing keys.",
+  "use_cases": [
+    "Caching for web applications",
+    "Session storage",
+    "Background job queues"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Connect to valkey.<your domain>, port 6379, with TLS turned on (rediss://). Use the user admin and the password, or the password alone. phpRedisAdmin uses the same login."
+  },
+  "links": [
+    {
+      "name": "phpRedisAdmin",
+      "sub": "admin"
+    }
+  ],
+  "getting_started": [
+    "Connect your app with the URL rediss://admin:<password>@valkey.{domain}:6379 (TLS is required; any Redis client works). Clients that only take a password can use it alone.",
+    "From the command line: valkey-cli --tls -h valkey.{domain} -p 6379 --user admin --askpass (redis-cli takes the same options).",
+    "Sign in to phpRedisAdmin at https://admin.{domain} with the user admin and the same password to browse, edit and delete keys.",
+    "Valkey keeps up to 40% of the server's RAM and then evicts the least-recently-used keys that have an expiry. For a job queue (Sidekiq, BullMQ, Celery) run CONFIG SET maxmemory-policy noeviction, then CONFIG REWRITE.",
+    "Data is saved to disk every second, so it survives restarts. Back it up with the Backups page."
+  ]
+}

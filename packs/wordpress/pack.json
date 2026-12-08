@@ -1,0 +1,53 @@
+{
+  "id": "wordpress",
+  "name": "WordPress Site",
+  "software": "WordPress",
+  "category": "web",
+  "tagline": "A WordPress website or shop, ready to log in and publish.",
+  "seo_title": "Install WordPress on a VPS in one click, with HTTPS",
+  "seo_description": "WordPress with MariaDB, HTTPS, a firewall and your admin login on a VPS you own. Faster than shared hosting, full root access.",
+  "groups": {
+    "Website": [
+      "WordPress",
+      "MariaDB"
+    ],
+    "Included": [
+      "Automatic HTTPS",
+      "Firewall and Fail2ban"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Log in at /wp-admin to change the site title, pick a theme and add pages."
+  },
+  "links": [
+    {
+      "name": "Website",
+      "sub": ""
+    },
+    {
+      "name": "Admin",
+      "sub": "",
+      "path": "/wp-admin/"
+    }
+  ],
+  "about": "WordPress powers a large share of the web, from personal sites to online shops with WooCommerce. This pack installs WordPress with a MariaDB database behind automatic HTTPS, finishes the WordPress installer for you and hands you a ready admin login, so you can pick a theme and start publishing straight away.",
+  "use_cases": [
+    "A business website or landing page",
+    "A blog or portfolio",
+    "An online shop with WooCommerce"
+  ],
+  "getting_started": [
+    "Sign in at https://{domain}/wp-admin as admin with the password from the setup screen.",
+    "Go to Settings → General and set your site title and tagline.",
+    "Pick a design in Appearance → Themes → Add New Theme.",
+    "Create your pages in Pages → Add New, then choose your home page in Settings → Reading.",
+    "Selling online? Install WooCommerce from Plugins → Add New Plugin and follow its setup wizard.",
+    "Using your own domain? Point its A record to your server's IP and change both addresses in Settings → General."
+  ]
+}

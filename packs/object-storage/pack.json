@@ -1,0 +1,46 @@
+{
+  "id": "object-storage",
+  "name": "S3 Object Storage",
+  "software": "RustFS",
+  "category": "files",
+  "tagline": "S3-compatible storage for apps and backups.",
+  "seo_title": "Self-host RustFS on a VPS: your own S3 object storage",
+  "seo_description": "RustFS on your own server: an S3-compatible API and web console over HTTPS, with your admin login. A MinIO alternative.",
+  "groups": {
+    "Storage": [
+      "RustFS"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 2,
+  "status": "available",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Sign in to the console with the username and password above. Apps connect to the S3 endpoint https://s3.<your domain> (region us-east-1, path-style)."
+  },
+  "links": [
+    {
+      "name": "Console",
+      "sub": "console"
+    },
+    {
+      "name": "S3 endpoint",
+      "sub": "s3"
+    }
+  ],
+  "about": "S3-compatible object storage on your own server: the same API that apps and backup tools already use with Amazon S3, at a fixed monthly cost. This pack runs RustFS, an open-source (Apache 2.0) alternative to MinIO, with its web console, and sets your own admin login.",
+  "use_cases": [
+    "Backup target for restic, Velero or Duplicati",
+    "File storage for your own apps",
+    "Hosting large downloads"
+  ],
+  "getting_started": [
+    "Sign in to the console at https://console.{domain} with the username admin and the password from the setup screen.",
+    "Create a bucket in Buckets → Create Bucket, for example \"backups\".",
+    "Create an access key for each app in Access Keys → Add Access Key, instead of giving apps the admin password.",
+    "Point your app or backup tool at the S3 endpoint https://s3.{domain} with region us-east-1 and path-style addressing.",
+    "Test from your computer with the AWS CLI: aws s3 ls --endpoint-url https://s3.{domain}"
+  ]
+}

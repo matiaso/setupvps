@@ -1,0 +1,43 @@
+{
+  "id": "backup-server",
+  "name": "Backup Server",
+  "category": "files",
+  "tagline": "A private target for restic backups from all your machines.",
+  "groups": {
+    "Backups": [
+      "restic REST server"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "about": "A private, append-only target for restic backups from your laptops and servers. Backups are encrypted on the client before they leave your machine.",
+  "use_cases": [
+    "Off-site backups for your computers",
+    "Backups for your other servers",
+    "A 3-2-1 backup strategy"
+  ],
+  "software": "restic",
+  "seo_title": "restic REST server on your own VPS: private off-site backups",
+  "seo_description": "A restic REST server with HTTPS and your login: encrypted, append-only backups from all your laptops and servers in one place.",
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "Use it as a restic repository: rest:https://admin:<password>@restic.<your domain>/admin/<machine name>. Backups can be added but not deleted over the network (append-only)."
+  },
+  "links": [
+    {
+      "name": "restic server",
+      "sub": "restic"
+    }
+  ],
+  "getting_started": [
+    "Install restic on the computer or server you want to back up (apt install restic, brew install restic, or winget install restic.restic on Windows).",
+    "Point restic at your server, one folder per machine: export RESTIC_REPOSITORY=rest:https://admin:<password>@restic.{domain}/admin/laptop",
+    "Run restic init and choose an encryption password. Keep it safe: your server never sees it, and without it the backups can't be restored.",
+    "Back up with restic backup ~/Documents, and schedule that command (cron, a systemd timer or Windows Task Scheduler).",
+    "List backups with restic snapshots and get files back with restic restore latest --target ~/restored.",
+    "The server is append-only: a client can add backups but can't delete them, so ransomware on one of your machines can't wipe its backups."
+  ]
+}

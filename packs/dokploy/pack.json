@@ -1,0 +1,20 @@
+{
+  "id": "dokploy",
+  "name": "Dokploy",
+  "category": "devops",
+  "tagline": "Deploy apps and databases with Docker, from a simple dashboard.",
+  "groups": {
+    "Platform": [
+      "Dokploy"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Dokploy deploys applications and databases with Docker from a simple dashboard, with support for Docker Compose, automatic HTTPS and backups.",
+  "use_cases": [
+    "Deploying apps from Git or Docker images",
+    "Managing several projects on one VPS",
+    "Scheduled database backups"
+  ]
+}

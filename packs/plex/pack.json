@@ -1,0 +1,21 @@
+{
+  "id": "plex",
+  "name": "Plex",
+  "category": "media",
+  "tagline": "Plex Media Server for your own movies and shows.",
+  "groups": {
+    "Media": [
+      "Plex Media Server"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "note": "Needs a Plex account to claim the server.",
+  "status": "coming_soon",
+  "about": "Plex Media Server organises your movies, shows and music and streams them to Plex apps on almost any device. You'll need a Plex account to claim the server.",
+  "use_cases": [
+    "Streaming your library with Plex apps",
+    "Sharing with friends who use Plex",
+    "Remote access to your media"
+  ]
+}

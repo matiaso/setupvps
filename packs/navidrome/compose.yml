@@ -1,0 +1,23 @@
+services:
+  navidrome:
+    image: deluan/navidrome:latest
+    restart: unless-stopped
+    user: "1000:1000"
+    environment:
+      ND_MUSICFOLDER: /music
+      ND_DATAFOLDER: /data
+      ND_SCANSCHEDULE: "@every 5m"
+      ND_LOGLEVEL: info
+    volumes:
+      - ./navidrome:/data
+      - ./music:/music:ro
+
+  # Upload music in the browser; Navidrome picks it up within 5 minutes.
+  filebrowser:
+    image: filebrowser/filebrowser:latest
+    restart: unless-stopped
+    user: "1000:1000"
+    command: ["--root=/srv", "--database=/database/filebrowser.db", "--address=0.0.0.0", "--port=80"]
+    volumes:
+      - ./music:/srv
+      - ./filebrowser:/database

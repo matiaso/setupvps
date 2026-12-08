@@ -1,0 +1,9 @@
+pgadmin.{$DOMAIN} {
+	reverse_proxy pgadmin:80
+}
+
+# Caddy gets the db.<domain> certificate; sync-cert.sh hands it to PostgreSQL (port 5432), so
+# clients can connect with sslmode=verify-full.
+db.{$DOMAIN} {
+	redir https://pgadmin.{$DOMAIN}{uri}
+}

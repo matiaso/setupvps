@@ -1,0 +1,9 @@
+admin.{$DOMAIN} {
+	reverse_proxy phpredisadmin:80
+}
+
+# Caddy gets the valkey.<domain> certificate; sync-cert.sh hands it to Valkey (TLS on port 6379),
+# so clients can connect with full certificate verification.
+valkey.{$DOMAIN} {
+	redir https://admin.{$DOMAIN}{uri}
+}

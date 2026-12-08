@@ -1,0 +1,22 @@
+{
+  "id": "outline",
+  "name": "Team Docs",
+  "category": "productivity",
+  "tagline": "A fast, collaborative knowledge base for teams.",
+  "groups": {
+    "Docs": [
+      "Outline",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Outline is a fast, beautiful knowledge base for teams, with real-time collaborative editing, Markdown shortcuts and great search.",
+  "use_cases": [
+    "Team documentation and wikis",
+    "Meeting notes and decisions",
+    "A Notion alternative for docs"
+  ]
+}

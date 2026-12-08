@@ -1,0 +1,21 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft Server",
+  "category": "media",
+  "tagline": "A Java Edition Minecraft server for you and your friends.",
+  "groups": {
+    "Game": [
+      "Minecraft (Paper)"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "note": "You must accept Mojang's EULA.",
+  "status": "coming_soon",
+  "about": "A Minecraft Java Edition server running Paper for good performance with plugins. Invite friends with your server's address. You must accept Mojang's EULA to run it.",
+  "use_cases": [
+    "A private server for friends",
+    "A modded or plugin server",
+    "A server that stays online 24/7"
+  ]
+}

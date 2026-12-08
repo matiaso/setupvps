@@ -1,0 +1,112 @@
+[
+ {
+  "id": "web",
+  "slug": "web-hosting",
+  "name": "Web hosting",
+  "description": "Websites, blogs, e-commerce and landing pages.",
+  "title": "Web hosting on your own VPS",
+  "seo_title": "WordPress, WooCommerce & Ghost on your own VPS",
+  "intro": "Run your website on a server you control instead of shared hosting. Pick WordPress for a site or shop, Ghost for a blog and newsletter, or a plain static site. We install the software, set up the database and turn on HTTPS, and you log in and publish.",
+  "color": "#6f9be8",
+  "color_light": "#1d4ed8"
+ },
+ {
+  "id": "files",
+  "slug": "file-storage-backup",
+  "name": "File storage & backup",
+  "description": "Cloud storage, file sharing, sync and backups.",
+  "title": "Self-hosted cloud storage and backups",
+  "seo_title": "Self-hosted cloud storage on a VPS: Nextcloud in one click",
+  "intro": "Keep your files on your own server instead of Google Drive or Dropbox. Sync folders between devices, share files with a link, and give your other machines a private place to back up to, all with storage you control.",
+  "color": "#45b8ab",
+  "color_light": "#0f766e"
+ },
+ {
+  "id": "communication",
+  "name": "Email & communication",
+  "slug": "email-communication",
+  "description": "Mail servers, team messaging and video meetings.",
+  "title": "Self-hosted team chat, email and video calls",
+  "seo_title": "Self-hosted team chat on a VPS: Mattermost in one click",
+  "intro": "Talk to your team without handing your conversations to a third party. Run Slack-style chat, encrypted Matrix rooms, browser video meetings or your own mail server on a VPS you own.",
+  "color": "#e57f7a",
+  "color_light": "#b42318"
+ },
+ {
+  "id": "networking",
+  "name": "Networking & security",
+  "slug": "networking-security",
+  "description": "VPN, DNS, remote access and single sign-on.",
+  "title": "Your own VPN, DNS and single sign-on",
+  "seo_title": "Your own VPN on a VPS: WireGuard, Xray, Pi-hole, Vaultwarden",
+  "intro": "Secure your devices and your apps from one server. Set up a WireGuard VPN with QR-code onboarding, block ads and trackers on every device, run a private mesh network, or add single sign-on in front of your apps.",
+  "color": "#5cb87a",
+  "color_light": "#15803d"
+ },
+ {
+  "id": "devops",
+  "name": "Development & DevOps",
+  "slug": "development-devops",
+  "description": "Git hosting, CI/CD and app deployment platforms.",
+  "title": "Self-hosted Git, CI/CD and deployment platforms",
+  "seo_title": "Self-hosted Git and Docker tools on a VPS: Gitea, Portainer",
+  "intro": "Host your code and ship your apps on infrastructure you control. Run a private Git server with CI, the full GitLab platform, or a Heroku-style deployment dashboard like Coolify or Dokploy.",
+  "color": "#e8955a",
+  "color_light": "#b54708"
+ },
+ {
+  "id": "media",
+  "name": "Media & entertainment",
+  "slug": "media-entertainment",
+  "description": "Movie streaming, music, photo libraries and game servers.",
+  "title": "Your own media server, photo library and game server",
+  "seo_title": "Your own media server on a VPS: Jellyfin, Navidrome",
+  "intro": "Stream your movies, shows and music to any device, back up your phone's photos to a private library, or run a game server for friends. Everything runs on your own VPS, with no subscription per user.",
+  "color": "#b08be0",
+  "color_light": "#6d28d9"
+ },
+ {
+  "id": "productivity",
+  "name": "Productivity & collaboration",
+  "slug": "productivity-collaboration",
+  "description": "Documents, wikis, project management and calendars.",
+  "title": "Self-hosted wiki, docs and project management",
+  "seo_title": "Self-hosted wiki on a VPS: BookStack in one click",
+  "intro": "Give your team a shared place to write, plan and organise. Run a wiki, a collaborative docs workspace, an office suite or a project tracker on your own server, with no per-seat pricing.",
+  "color": "#d4b24c",
+  "color_light": "#8a6100"
+ },
+ {
+  "id": "business",
+  "name": "Business management",
+  "slug": "business-management",
+  "description": "CRM, ERP, invoicing, accounting and customer support.",
+  "title": "Self-hosted CRM, ERP and invoicing",
+  "seo_title": "Self-hosted ERP and invoicing on a VPS: Odoo, Invoice Ninja",
+  "intro": "Run the back office of your business on software you own: send quotes and invoices, track customers and deals, manage inventory and accounting, or answer customers from a shared inbox.",
+  "color": "#e07aa8",
+  "color_light": "#a3195b"
+ },
+ {
+  "id": "data",
+  "name": "Databases & analytics",
+  "slug": "databases-analytics",
+  "description": "Database hosting, caching, BI and website analytics.",
+  "title": "Self-hosted databases and analytics",
+  "seo_title": "PostgreSQL, MariaDB and Umami analytics on your own VPS",
+  "intro": "Host the data your apps depend on and understand what's happening on your sites. Run PostgreSQL, MariaDB or Valkey, build dashboards with Metabase, or replace Google Analytics with a privacy-friendly alternative.",
+  "color": "#9cc35a",
+  "color_light": "#4d7c0f"
+ },
+ {
+  "id": "automation",
+  "name": "Automation & AI",
+  "slug": "automation-ai",
+  "description": "Workflow automation, AI assistants and local LLMs.",
+  "title": "Self-hosted automation and private AI",
+  "seo_title": "Self-host n8n and Node-RED on a VPS in one click",
+  "intro": "Automate the busywork between your apps and run AI on your own terms. Build workflows with n8n or Node-RED, chat with open models that never leave your server, or create AI apps and agents with Dify.",
+  "color": "#4fb8cf",
+  "color_light": "#0e7490"
+ }
+]

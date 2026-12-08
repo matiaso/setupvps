@@ -1,0 +1,21 @@
+{
+  "id": "ai-chat",
+  "name": "Private AI Chat",
+  "category": "automation",
+  "tagline": "ChatGPT-style chat with local open models. Nothing leaves your server.",
+  "groups": {
+    "AI": [
+      "Ollama",
+      "Open WebUI"
+    ]
+  },
+  "min_ram_gb": 8,
+  "recommended_ram_gb": 16,
+  "status": "coming_soon",
+  "about": "A ChatGPT-style assistant running open models such as Llama, Mistral and Qwen with Ollama, behind the Open WebUI chat interface. Conversations never leave your server. CPU-only models need a server with plenty of RAM.",
+  "use_cases": [
+    "Private AI chat for a team",
+    "Chatting with your own documents",
+    "Experimenting with open models"
+  ]
+}

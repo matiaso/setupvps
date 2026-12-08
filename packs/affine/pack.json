@@ -1,0 +1,22 @@
+{
+  "id": "affine",
+  "name": "AFFiNE",
+  "category": "productivity",
+  "tagline": "Docs, whiteboards and databases in one workspace.",
+  "groups": {
+    "Workspace": [
+      "AFFiNE",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "AFFiNE combines documents, whiteboards and databases in one workspace, as an open-source alternative to Notion and Miro.",
+  "use_cases": [
+    "Planning on a whiteboard",
+    "Notes that turn into databases",
+    "A Notion alternative"
+  ]
+}

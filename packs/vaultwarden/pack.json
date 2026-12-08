@@ -1,0 +1,51 @@
+{
+  "id": "vaultwarden",
+  "name": "Password Manager",
+  "software": "Vaultwarden",
+  "category": "networking",
+  "tagline": "Your own Bitwarden-compatible password manager, on your server.",
+  "seo_title": "Self-host Vaultwarden on a VPS: your own Bitwarden server",
+  "seo_description": "Vaultwarden with HTTPS and invite-only sign-ups on your own server. Works with all the Bitwarden apps and browser extensions.",
+  "groups": {
+    "Passwords": [
+      "Vaultwarden"
+    ],
+    "Included": [
+      "Automatic HTTPS",
+      "Invite-only sign-ups"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "estimate": "about 10 minutes",
+  "result": {
+    "username": "",
+    "password_key": "admin_password",
+    "note": "The password opens the admin page (vault.<your domain>/admin): invite your email there, then create your account at vault.<your domain>."
+  },
+  "links": [
+    {
+      "name": "Vaultwarden",
+      "sub": "vault"
+    },
+    {
+      "name": "Admin page",
+      "sub": "vault",
+      "path": "/admin"
+    }
+  ],
+  "about": "Vaultwarden is a lightweight server compatible with the Bitwarden apps: the browser extensions, the phone and desktop apps all work with it. Your passwords are encrypted on your devices and stored on your own server instead of a company's cloud. Sign-ups are closed: you invite the people who may create an account.",
+  "use_cases": [
+    "Replacing 1Password, LastPass or Bitwarden's cloud",
+    "Sharing passwords with family or a small team",
+    "Keeping 2FA codes and secure notes in one place"
+  ],
+  "getting_started": [
+    "Open https://vault.{domain}/admin and sign in with the password from the setup screen.",
+    "Under Users, invite your email address (and anyone else's).",
+    "Open https://vault.{domain} and create your account with that email address. Choose a strong master password: nobody can reset it.",
+    "Install the Bitwarden app or browser extension, choose \"self-hosted\" and enter https://vault.{domain} as the server URL."
+  ],
+  "nixos": "available"
+}

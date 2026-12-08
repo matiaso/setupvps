@@ -1,0 +1,42 @@
+{
+  "id": "portainer",
+  "name": "Portainer",
+  "software": "Portainer",
+  "category": "devops",
+  "tagline": "A web dashboard to manage Docker containers.",
+  "seo_title": "Install Portainer on a VPS in one click: Docker web UI",
+  "seo_description": "Portainer CE with HTTPS and your admin login on your own server. Manage containers, stacks and images from the browser.",
+  "groups": {
+    "Containers": [
+      "Portainer CE"
+    ]
+  },
+  "min_ram_gb": 1,
+  "recommended_ram_gb": 1,
+  "status": "available",
+  "about": "Portainer gives you a web dashboard for Docker: start and stop containers, read logs, manage volumes and deploy stacks without the command line. This pack connects it to the server's own Docker and creates your admin account, so the open \"create the first user\" page never exists.",
+  "use_cases": [
+    "Managing containers from the browser",
+    "Deploying Docker Compose stacks",
+    "Giving a team visibility into a server"
+  ],
+  "estimate": "10 to 30 minutes on a brand-new server",
+  "result": {
+    "username": "admin",
+    "password_key": "admin_password",
+    "note": "This server's Docker is already connected as the \"local\" environment."
+  },
+  "links": [
+    {
+      "name": "Portainer",
+      "sub": "portainer"
+    }
+  ],
+  "getting_started": [
+    "Sign in at https://portainer.{domain} as admin with the password from the setup screen.",
+    "Open the \"local\" environment to see this server's containers, images, volumes and networks.",
+    "Deploy an app in Stacks → Add stack by pasting a Docker Compose file.",
+    "Open a container to read its logs, see its stats or start a console.",
+    "Portainer controls Docker as root: keep the password safe and add team members with limited roles in Users."
+  ]
+}

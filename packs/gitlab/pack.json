@@ -1,0 +1,20 @@
+{
+  "id": "gitlab",
+  "name": "GitLab",
+  "category": "devops",
+  "tagline": "The full GitLab platform: Git, CI/CD, registry and issues.",
+  "groups": {
+    "Platform": [
+      "GitLab CE"
+    ]
+  },
+  "min_ram_gb": 8,
+  "recommended_ram_gb": 8,
+  "status": "coming_soon",
+  "about": "The complete GitLab Community Edition: Git hosting, merge requests, CI/CD pipelines, a container registry and issue boards in one platform. It needs a larger server (8 GB of RAM or more).",
+  "use_cases": [
+    "A full DevOps platform for a company",
+    "Self-hosted CI/CD with a container registry",
+    "Replacing GitLab SaaS"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "plane",
+  "name": "Project Management",
+  "category": "productivity",
+  "tagline": "Issues, cycles and roadmaps: an open-source Jira alternative.",
+  "groups": {
+    "Projects": [
+      "Plane"
+    ]
+  },
+  "min_ram_gb": 4,
+  "recommended_ram_gb": 8,
+  "status": "coming_soon",
+  "about": "Plane is open-source project management with issues, cycles, modules and roadmaps, as an alternative to Jira and Linear.",
+  "use_cases": [
+    "Sprint planning for software teams",
+    "Roadmaps and product planning",
+    "Replacing Jira or Linear"
+  ]
+}

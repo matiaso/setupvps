@@ -1,0 +1,22 @@
+{
+  "id": "erpnext",
+  "name": "ERPNext",
+  "category": "business",
+  "tagline": "Full ERP: accounting, inventory, HR, manufacturing.",
+  "groups": {
+    "ERP": [
+      "ERPNext",
+      "MariaDB",
+      "Redis"
+    ]
+  },
+  "min_ram_gb": 4,
+  "recommended_ram_gb": 8,
+  "status": "coming_soon",
+  "about": "ERPNext is a full open-source ERP covering accounting, inventory, manufacturing, HR and projects. It needs a larger server.",
+  "use_cases": [
+    "Manufacturing and inventory management",
+    "Accounting for a growing company",
+    "HR and payroll"
+  ]
+}

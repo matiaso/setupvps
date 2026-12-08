@@ -1,0 +1,21 @@
+{
+  "id": "matrix",
+  "name": "Matrix Chat",
+  "category": "communication",
+  "tagline": "Federated, end-to-end encrypted chat.",
+  "groups": {
+    "Chat": [
+      "Synapse",
+      "Element web"
+    ]
+  },
+  "min_ram_gb": 2,
+  "recommended_ram_gb": 4,
+  "status": "coming_soon",
+  "about": "Matrix is an open, federated chat network with end-to-end encryption. Run your own Synapse server with the Element web app and talk to anyone on the Matrix network.",
+  "use_cases": [
+    "Encrypted chat for a family or team",
+    "Bridging to other chat networks",
+    "A community server you control"
+  ]
+}

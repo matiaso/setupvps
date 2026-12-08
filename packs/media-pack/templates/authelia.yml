@@ -1,0 +1,36 @@
+# Rendered by install.sh: __DOMAIN__ and the __*_SECRET__ placeholders are replaced.
+server:
+  address: 'tcp://:9091'
+
+log:
+  level: 'info'
+
+identity_validation:
+  reset_password:
+    jwt_secret: '__JWT_SECRET__'
+
+authentication_backend:
+  file:
+    path: '/config/users_database.yml'
+
+access_control:
+  default_policy: 'deny'
+  rules:
+    - domain: '*.__DOMAIN__'
+      policy: 'one_factor'
+
+session:
+  secret: '__SESSION_SECRET__'
+  cookies:
+    - domain: '__DOMAIN__'
+      authelia_url: 'https://auth.__DOMAIN__'
+      default_redirection_url: 'https://home.__DOMAIN__'
+
+storage:
+  encryption_key: '__STORAGE_SECRET__'
+  local:
+    path: '/config/db.sqlite3'
+
+notifier:
+  filesystem:
+    filename: '/config/notification.txt'

@@ -1,0 +1,41 @@
+x-nextcloud: &nextcloud
+  image: nextcloud:stable-apache
+  restart: unless-stopped
+  volumes:
+    - ./nextcloud:/var/www/html
+  environment:
+    POSTGRES_HOST: db
+    POSTGRES_DB: nextcloud
+    POSTGRES_USER: nextcloud
+    POSTGRES_PASSWORD: ${DB_PASSWORD}
+    REDIS_HOST: redis
+    NEXTCLOUD_ADMIN_USER: admin
+    NEXTCLOUD_ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    NEXTCLOUD_TRUSTED_DOMAINS: cloud.${DOMAIN}
+    OVERWRITEPROTOCOL: https
+    OVERWRITECLIURL: https://cloud.${DOMAIN}
+    TRUSTED_PROXIES: 172.16.0.0/12
+    PHP_UPLOAD_LIMIT: 10G
+    PHP_MEMORY_LIMIT: 512M
+  depends_on: [db, redis]
+
+services:
+  app: *nextcloud
+
+  cron:
+    <<: *nextcloud
+    entrypoint: /cron.sh
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nextcloud
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: nextcloud
+    volumes:
+      - ./postgres:/var/lib/postgresql/data
+
+  redis:
+    image: valkey/valkey:8-alpine
+    restart: unless-stopped
