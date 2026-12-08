@@ -145,7 +145,7 @@ def qbittorrent():
 
 
 # --------------------------------------------------------------------------- Jellyfin
-JF_AUTH = 'MediaBrowser Client="mytvsurf", Device="installer", DeviceId="mytvsurf-installer", Version="1.0"'
+JF_AUTH = 'MediaBrowser Client="setupvps", Device="installer", DeviceId="setupvps-installer", Version="1.0"'
 
 
 def jellyfin():
@@ -179,11 +179,11 @@ def jellyfin():
             log(f"library {f['Name']}: real-time monitoring on")
 
     keys = jf.get("/Auth/Keys")["Items"]
-    key = next((k["AccessToken"] for k in keys if k["AppName"] == "mytvsurf"), None)
+    key = next((k["AccessToken"] for k in keys if k["AppName"] == "setupvps"), None)
     if not key:
-        jf.post("/Auth/Keys?app=mytvsurf")
-        key = next(k["AccessToken"] for k in jf.get("/Auth/Keys")["Items"] if k["AppName"] == "mytvsurf")
-        log("API key 'mytvsurf' created")
+        jf.post("/Auth/Keys?app=setupvps")
+        key = next(k["AccessToken"] for k in jf.get("/Auth/Keys")["Items"] if k["AppName"] == "setupvps")
+        log("API key 'setupvps' created")
     return key
 
 

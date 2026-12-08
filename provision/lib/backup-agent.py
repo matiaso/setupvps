@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """setupvps backup agent: backs up and restores this server's pack, driven from the customer's browser.
 
-The customer's S3 credentials never come here. Their browser (on setupvps.co or mytv.surf) keeps
+The customer's S3 credentials never come here. Their browser (on the setup website) keeps
 them and signs short-lived S3 links; this agent only receives those links:
 
   POST /backup   {"upload_url", "recipients"}       archive the pack, encrypt (to the customer's backup
@@ -50,7 +50,9 @@ RECIPIENT = f"{ETC}/backup-recipient.pub"
 STATE = "/var/lib/setupvps/backup-state.json"
 SOCKET = os.environ.get("AGENT_SOCKET", "/var/lib/setupvps/sock/backup.sock")
 TCP = os.environ.get("AGENT_TCP", "")          # tests only, e.g. "0.0.0.0:8765"
-ORIGINS = {"https://setupvps.co", "https://mytv.surf", *os.environ.get("AGENT_EXTRA_ORIGINS", "").split()}
+ORIGINS_FILE = f"{ETC}/agent-origins"         # the website the customer set up from (deploy.sh)
+ORIGINS = {"https://setupvps.co", *os.environ.get("AGENT_EXTRA_ORIGINS", "").split(),
+           *(open(ORIGINS_FILE).read().split() if os.path.exists(ORIGINS_FILE) else [])}
 WORK = "/var/tmp"
 MAX_BODY = 64 * 1024
 

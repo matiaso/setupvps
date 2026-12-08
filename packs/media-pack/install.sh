@@ -145,7 +145,7 @@ docker run --rm --network mediapack_mediapack -v "$APP:/opt/mediapack" \
   python:3.14-slim sh -c 'pip install -q --root-user-action=ignore --disable-pip-version-check uptime-kuma-api && python /opt/mediapack/configure.py'
 
 log "Done"
-# Machine-readable result for the setupvps/mytv.surf app (it hides this line from its logs).
+# Machine-readable result for the setupvps app (it hides this line from its logs).
 echo "##result admin_password $ADMIN_PW"
 # Backup agent: backs up the settings (not the media files or caches), if setup asked for it.
 if [ -f /etc/setupvps/agent-token.sha256 ]; then

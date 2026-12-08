@@ -2,8 +2,8 @@
 
 A pack is everything needed to turn a freshly wiped VPS into a working setup. Each folder here
 with a `pack.json` and an `install.sh` is a pack. The app picks them up at startup, so adding a
-folder and redeploying (`k8s/apply.sh`) is enough. setupvps.co lists every pack. mytv.surf lists
-only the packs named in `SITES` in `app/server.py`.
+folder and redeploying (`k8s/apply.sh`) is enough. setupvps.co lists every pack; a site can
+also offer a subset (`SITES` in `app/server.py`).
 
 ## How a pack runs
 

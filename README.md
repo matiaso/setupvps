@@ -1,12 +1,11 @@
 # setupvps
 
-The open scripts behind **[mytv.surf](https://mytv.surf)** and **[setupvps.co](https://setupvps.co)**:
-everything that runs on your server when you set up a pack.
+The open scripts behind **[setupvps.co](https://setupvps.co)**: everything that runs on your
+server when you set up a pack.
 
-mytv.surf turns a VPS you rent into your own private streaming service (Jellyfin, requests,
-Sonarr, Radarr, single sign-on, automatic updates). setupvps.co does the same for
-WordPress, Nextcloud, n8n, a WireGuard VPN, Vaultwarden and more. Setup is free, and the
-server stays yours, with full root access.
+setupvps.co installs self-hosted apps on a VPS you rent: a Jellyfin media server, WordPress,
+Nextcloud, n8n, a WireGuard VPN, Vaultwarden and more. Setup is free, and the server stays
+yours, with full root access.
 
 This repository exists so you can read, before you click, exactly what will be installed on
 your server and how.
@@ -35,12 +34,12 @@ server (sign in over HTTPS, use the main feature, reject wrong passwords) before
 
 | Pack | Category | What you get | Scripts |
 |---|---|---|---|
-| [Media Pack (Jellyfin)](https://mytv.surf) | Media & entertainment | Your own streaming service, with requests, automation and maintenance included. | [`packs/media-pack`](packs/media-pack) |
 | [Backup Server (restic)](https://setupvps.co/apps/backup-server) | File storage & backup | A private target for restic backups from all your machines. | [`packs/backup-server`](packs/backup-server) |
 | [Ghost Blog](https://setupvps.co/apps/ghost) | Web hosting | A fast publishing platform for blogs and newsletters. | [`packs/ghost`](packs/ghost) |
 | [Git Server (Gitea)](https://setupvps.co/apps/gitea) | Development & DevOps | Private Git hosting with issues, pull requests and CI. | [`packs/gitea`](packs/gitea) |
 | [Invoicing (Invoice Ninja)](https://setupvps.co/apps/invoiceninja) | Business management | Quotes, invoices, payments and expenses for your business. | [`packs/invoiceninja`](packs/invoiceninja) |
 | [MariaDB](https://setupvps.co/apps/mariadb) | Databases & analytics | MariaDB server with a web admin. | [`packs/mariadb`](packs/mariadb) |
+| [Media Pack (Jellyfin)](https://setupvps.co/apps/media-pack) | Media & entertainment | Your own streaming service, with requests, automation and maintenance included. | [`packs/media-pack`](packs/media-pack) |
 | [Music Server (Navidrome)](https://setupvps.co/apps/navidrome) | Media & entertainment | Stream your music collection to any device or Subsonic app. | [`packs/navidrome`](packs/navidrome) |
 | [Nextcloud](https://setupvps.co/apps/nextcloud) | File storage & backup | Your own Dropbox and Google Drive: files, sharing, calendar and contacts. | [`packs/nextcloud`](packs/nextcloud) |
 | [Node-RED](https://setupvps.co/apps/node-red) | Automation & AI | Flow-based automation for APIs, IoT and home automation. | [`packs/node-red`](packs/node-red) |
@@ -66,6 +65,23 @@ server (sign in over HTTPS, use the main feature, reject wrong passwords) before
 
 Packs marked "coming soon" are on the roadmap ([`packs/roadmap.json`](packs/roadmap.json)) and
 are released once they pass their test on a real server.
+
+## Get a server
+
+Packs run on any VPS with a fresh **Ubuntu 26.04** and a public IPv4 address. Providers that
+work well:
+
+- **[Servers Guru](https://servers.guru/anonymous-unmetered-vps/?aff=1)** *(preferred, sponsored link)*: One-click: we list your servers and reinstall the one you pick for you.
+- **[FlokiNET](https://flokinet.is/)**: Privacy-focused hosting in Iceland, Romania and Finland.
+- **[Njalla](https://njal.la/)**: Privacy service with VPS hosted in Sweden.
+- **[IncogNET](https://incognet.io/)**: Privacy-focused KVM VPS, with crypto payments processed in-house.
+- **[AlexHost](https://alexhost.com/)**: Budget VPS in Moldova and other European locations.
+- **[PrivateAlps](https://privatealps.net/)**: Privacy-focused VPS in Switzerland.
+- Any other provider: reinstall the server with Ubuntu 26.04 yourself, then enter its IP and
+  root password on setupvps.co (or use `deploy.sh` below).
+
+Sponsored links are marked: we earn a commission when you buy a server through them, and you
+pay the provider's regular price. It's how setupvps.co stays free.
 
 ## Run a pack yourself
 
